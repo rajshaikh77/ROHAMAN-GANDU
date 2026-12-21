@@ -1,0 +1,2325 @@
+{
+  "title": "How Engineers Rotated an 11,000-Ton Office Building (1930)",
+  "aspect": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": "en-US-BrianNeural",
+  "rate": "+15%",
+  "pitch": "-2Hz",
+  "duration": 46.3107,
+  "totalFrames": 1390,
+  "wordCount": 167,
+  "wpm": 216.4,
+  "events": {
+    "operatorTime": 42.9705,
+    "hangupTime": 45.0807
+  },
+  "loudness": {
+    "targetLufs": -14.0,
+    "measuredLufs": -14.0,
+    "measuredPeakDbfs": -2.0
+  },
+  "beats": [
+    {
+      "id": "B01",
+      "title": "Paradox Hook",
+      "cameraCue": "low_angle_push_in_lifted_building",
+      "start": 0.0,
+      "end": 5.6578,
+      "duration": 5.6578,
+      "segments": [
+        {
+          "id": "B01_a",
+          "text": "In nineteen thirty, engineers picked up an entire office building, turned it sideways,",
+          "speechStart": 0.0,
+          "speechEnd": 3.878,
+          "pauseAfter": 0.14,
+          "measuredOnset": 0.2165,
+          "firstWordBoundary": 0.1
+        },
+        {
+          "id": "B01_b",
+          "text": "and the people inside kept working.",
+          "speechStart": 4.018,
+          "speechEnd": 5.5178,
+          "pauseAfter": 0.14,
+          "measuredOnset": 0.2186,
+          "firstWordBoundary": 0.1
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "title": "Meet Our Office Guy",
+      "cameraCue": "office_push_in_desk_to_window",
+      "start": 5.6578,
+      "end": 10.3072,
+      "duration": 4.6494,
+      "segments": [
+        {
+          "id": "B02_a",
+          "text": "Imagine you're this guy. Every morning, same desk, same coffee, same view of Meridian Street.",
+          "speechStart": 5.6578,
+          "speechEnd": 10.1872,
+          "pauseAfter": 0.12,
+          "measuredOnset": 0.2191,
+          "firstWordBoundary": 0.1
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "title": "Need Bigger HQ",
+      "cameraCue": "crane_pull_out_corner_lot",
+      "start": 10.3072,
+      "end": 13.4973,
+      "duration": 3.1901,
+      "segments": [
+        {
+          "id": "B03_a",
+          "text": "Now, Indiana Bell needed a bigger headquarters in Indianapolis.",
+          "speechStart": 10.3072,
+          "speechEnd": 13.3773,
+          "pauseAfter": 0.12,
+          "measuredOnset": 0.2235,
+          "firstWordBoundary": 0.1
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "title": "One Problem",
+      "cameraCue": "fast_push_in_footprint_problem",
+      "start": 13.4973,
+      "end": 16.1505,
+      "duration": 2.6532,
+      "segments": [
+        {
+          "id": "B04_a",
+          "text": "There was just one problem.",
+          "speechStart": 13.4973,
+          "speechEnd": 14.4878,
+          "pauseAfter": 0.18,
+          "measuredOnset": 0.2329,
+          "firstWordBoundary": 0.1
+        },
+        {
+          "id": "B04_b",
+          "text": "Their old one was sitting on the spot.",
+          "speechStart": 14.6678,
+          "speechEnd": 16.0305,
+          "pauseAfter": 0.12,
+          "measuredOnset": 0.217,
+          "firstWordBoundary": 0.1
+        }
+      ]
+    },
+    {
+      "id": "B05",
+      "title": "Live Switchboards Inside",
+      "cameraCue": "lateral_truck_switchboard_cutaway",
+      "start": 16.1505,
+      "end": 18.9967,
+      "duration": 2.8462,
+      "segments": [
+        {
+          "id": "B05_a",
+          "text": "And inside were the switchboards connecting people's phone calls.",
+          "speechStart": 16.1505,
+          "speechEnd": 18.8767,
+          "pauseAfter": 0.12,
+          "measuredOnset": 0.2226,
+          "firstWordBoundary": 0.1
+        }
+      ]
+    },
+    {
+      "id": "B06",
+      "title": "Eight Stories on Rollers",
+      "cameraCue": "pedestal_descend_to_rollers",
+      "start": 18.9967,
+      "end": 22.2658,
+      "duration": 3.2691,
+      "segments": [
+        {
+          "id": "B06_a",
+          "text": "So instead of tearing it down, they put all eight stories on rollers.",
+          "speechStart": 18.9967,
+          "speechEnd": 22.1458,
+          "pauseAfter": 0.12,
+          "measuredOnset": 0.217,
+          "firstWordBoundary": 0.1
+        }
+      ]
+    },
+    {
+      "id": "B07",
+      "title": "11,000 Tons Weight",
+      "cameraCue": "slow_low_truck_under_beams",
+      "start": 22.2658,
+      "end": 24.2065,
+      "duration": 1.9407,
+      "segments": [
+        {
+          "id": "B07_a",
+          "text": "That's eleven thousand tons of brick and steel.",
+          "speechStart": 22.2658,
+          "speechEnd": 24.0865,
+          "pauseAfter": 0.12,
+          "measuredOnset": 0.2187,
+          "firstWordBoundary": 0.1
+        }
+      ]
+    },
+    {
+      "id": "B08",
+      "title": "Screw Jacks Push",
+      "cameraCue": "macro_push_screw_jacks",
+      "start": 24.2065,
+      "end": 26.6886,
+      "duration": 2.4821,
+      "segments": [
+        {
+          "id": "B08_a",
+          "text": "Crews pushed with jacks, a fraction of an inch at a time.",
+          "speechStart": 24.2065,
+          "speechEnd": 26.5686,
+          "pauseAfter": 0.12,
+          "measuredOnset": 0.218,
+          "firstWordBoundary": 0.1
+        }
+      ]
+    },
+    {
+      "id": "B09",
+      "title": "Spliced Flexible Cables",
+      "cameraCue": "follow_track_cable_loops",
+      "start": 26.6886,
+      "end": 29.0075,
+      "duration": 2.3189,
+      "segments": [
+        {
+          "id": "B09_a",
+          "text": "They spliced extra cable into the phone lines.",
+          "speechStart": 26.6886,
+          "speechEnd": 28.8875,
+          "pauseAfter": 0.12,
+          "measuredOnset": 0.214,
+          "firstWordBoundary": 0.1
+        }
+      ]
+    },
+    {
+      "id": "B10",
+      "title": "Swinging Sidewalk",
+      "cameraCue": "elevated_orbit_swing_sidewalk",
+      "start": 29.0075,
+      "end": 31.4995,
+      "duration": 2.492,
+      "segments": [
+        {
+          "id": "B10_a",
+          "text": "Even the sidewalk swung around to follow the front door.",
+          "speechStart": 29.0075,
+          "speechEnd": 31.3795,
+          "pauseAfter": 0.12,
+          "measuredOnset": 0.2147,
+          "firstWordBoundary": 0.1
+        }
+      ]
+    },
+    {
+      "id": "B11",
+      "title": "52 South, 90 Turn, 100 West",
+      "cameraCue": "isometric_orbit_full_building_move",
+      "start": 31.4995,
+      "end": 38.7726,
+      "duration": 7.273,
+      "segments": [
+        {
+          "id": "B11_a",
+          "text": "And while our guy was busy drinking coffee, his entire office rolled fifty two feet south, turned ninety degrees, then slid another hundred feet west.",
+          "speechStart": 31.4995,
+          "speechEnd": 38.6326,
+          "pauseAfter": 0.14,
+          "measuredOnset": 0.2191,
+          "firstWordBoundary": 0.1
+        }
+      ]
+    },
+    {
+      "id": "B12",
+      "title": "Month Time-Lapse",
+      "cameraCue": "pull_out_calendar_timelapse",
+      "start": 38.7726,
+      "end": 40.0251,
+      "duration": 1.2525,
+      "segments": [
+        {
+          "id": "B12_a",
+          "text": "The whole move took about a month.",
+          "speechStart": 38.7726,
+          "speechEnd": 39.9051,
+          "pauseAfter": 0.12,
+          "measuredOnset": 0.2223,
+          "firstWordBoundary": 0.1
+        }
+      ]
+    },
+    {
+      "id": "B13",
+      "title": "Phones Worked Entire Time",
+      "cameraCue": "push_in_switchboard_success",
+      "start": 40.0251,
+      "end": 41.6045,
+      "duration": 1.5794,
+      "segments": [
+        {
+          "id": "B13_a",
+          "text": "The phones worked the entire time.",
+          "speechStart": 40.0251,
+          "speechEnd": 41.4445,
+          "pauseAfter": 0.16,
+          "measuredOnset": 0.2191,
+          "firstWordBoundary": 0.1
+        }
+      ]
+    },
+    {
+      "id": "B14",
+      "title": "Looks Out Window",
+      "cameraCue": "intimate_push_in_window_turn",
+      "start": 41.6045,
+      "end": 42.9705,
+      "duration": 1.3661,
+      "segments": [
+        {
+          "id": "B14_a",
+          "text": "Then he looked out the window.",
+          "speechStart": 41.6045,
+          "speechEnd": 42.6705,
+          "pauseAfter": 0.3,
+          "measuredOnset": 0.2189,
+          "firstWordBoundary": 0.1
+        }
+      ]
+    },
+    {
+      "id": "B15",
+      "title": "Missing Street Payoff",
+      "cameraCue": "ots_rack_focus_static_hold",
+      "start": 42.9705,
+      "end": 46.3107,
+      "duration": 3.3402,
+      "segments": [
+        {
+          "id": "B15_a",
+          "text": "Operator?",
+          "speechStart": 42.9705,
+          "speechEnd": 43.4561,
+          "pauseAfter": 0.24,
+          "measuredOnset": 0.219,
+          "firstWordBoundary": 0.1
+        },
+        {
+          "id": "B15_b",
+          "text": "I'd like to report a missing street.",
+          "speechStart": 43.6961,
+          "speechEnd": 44.9607,
+          "pauseAfter": 1.35,
+          "measuredOnset": 0.2191,
+          "firstWordBoundary": 0.1
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "In",
+      "start": 0.025,
+      "end": 0.188,
+      "beatId": "B01",
+      "segmentId": "B01_a"
+    },
+    {
+      "text": "nineteen",
+      "start": 0.1989,
+      "end": 0.5793,
+      "beatId": "B01",
+      "segmentId": "B01_a"
+    },
+    {
+      "text": "thirty",
+      "start": 0.5902,
+      "end": 0.9489,
+      "beatId": "B01",
+      "segmentId": "B01_a"
+    },
+    {
+      "text": "engineers",
+      "start": 1.0359,
+      "end": 1.4815,
+      "beatId": "B01",
+      "segmentId": "B01_a"
+    },
+    {
+      "text": "picked",
+      "start": 1.4924,
+      "end": 1.7098,
+      "beatId": "B01",
+      "segmentId": "B01_a"
+    },
+    {
+      "text": "up",
+      "start": 1.7207,
+      "end": 1.8294,
+      "beatId": "B01",
+      "segmentId": "B01_a"
+    },
+    {
+      "text": "an",
+      "start": 1.8402,
+      "end": 1.9272,
+      "beatId": "B01",
+      "segmentId": "B01_a"
+    },
+    {
+      "text": "entire",
+      "start": 1.938,
+      "end": 2.4163,
+      "beatId": "B01",
+      "segmentId": "B01_a"
+    },
+    {
+      "text": "office",
+      "start": 2.4272,
+      "end": 2.688,
+      "beatId": "B01",
+      "segmentId": "B01_a"
+    },
+    {
+      "text": "building",
+      "start": 2.6989,
+      "end": 3.0467,
+      "beatId": "B01",
+      "segmentId": "B01_a"
+    },
+    {
+      "text": "turned",
+      "start": 3.0793,
+      "end": 3.2967,
+      "beatId": "B01",
+      "segmentId": "B01_a"
+    },
+    {
+      "text": "it",
+      "start": 3.3076,
+      "end": 3.3837,
+      "beatId": "B01",
+      "segmentId": "B01_a"
+    },
+    {
+      "text": "sideways,",
+      "start": 3.3946,
+      "end": 3.938,
+      "beatId": "B01",
+      "segmentId": "B01_a"
+    },
+    {
+      "text": "and",
+      "start": 4.043,
+      "end": 4.1952,
+      "beatId": "B01",
+      "segmentId": "B01_b"
+    },
+    {
+      "text": "the",
+      "start": 4.2061,
+      "end": 4.2713,
+      "beatId": "B01",
+      "segmentId": "B01_b"
+    },
+    {
+      "text": "people",
+      "start": 4.2821,
+      "end": 4.5539,
+      "beatId": "B01",
+      "segmentId": "B01_b"
+    },
+    {
+      "text": "inside",
+      "start": 4.5648,
+      "end": 4.9778,
+      "beatId": "B01",
+      "segmentId": "B01_b"
+    },
+    {
+      "text": "kept",
+      "start": 4.9887,
+      "end": 5.2169,
+      "beatId": "B01",
+      "segmentId": "B01_b"
+    },
+    {
+      "text": "working.",
+      "start": 5.2278,
+      "end": 5.5865,
+      "beatId": "B01",
+      "segmentId": "B01_b"
+    },
+    {
+      "text": "Imagine",
+      "start": 5.6828,
+      "end": 6.1285,
+      "beatId": "B02",
+      "segmentId": "B02_a"
+    },
+    {
+      "text": "you're",
+      "start": 6.1393,
+      "end": 6.2589,
+      "beatId": "B02",
+      "segmentId": "B02_a"
+    },
+    {
+      "text": "this",
+      "start": 6.2697,
+      "end": 6.4002,
+      "beatId": "B02",
+      "segmentId": "B02_a"
+    },
+    {
+      "text": "guy",
+      "start": 6.411,
+      "end": 6.6719,
+      "beatId": "B02",
+      "segmentId": "B02_a"
+    },
+    {
+      "text": "Every",
+      "start": 6.9806,
+      "end": 7.2415,
+      "beatId": "B02",
+      "segmentId": "B02_a"
+    },
+    {
+      "text": "morning",
+      "start": 7.2524,
+      "end": 7.6328,
+      "beatId": "B02",
+      "segmentId": "B02_a"
+    },
+    {
+      "text": "same",
+      "start": 7.6654,
+      "end": 7.9154,
+      "beatId": "B02",
+      "segmentId": "B02_a"
+    },
+    {
+      "text": "desk",
+      "start": 7.9262,
+      "end": 8.3067,
+      "beatId": "B02",
+      "segmentId": "B02_a"
+    },
+    {
+      "text": "same",
+      "start": 8.3502,
+      "end": 8.6002,
+      "beatId": "B02",
+      "segmentId": "B02_a"
+    },
+    {
+      "text": "coffee",
+      "start": 8.611,
+      "end": 9.035,
+      "beatId": "B02",
+      "segmentId": "B02_a"
+    },
+    {
+      "text": "same",
+      "start": 9.0567,
+      "end": 9.2958,
+      "beatId": "B02",
+      "segmentId": "B02_a"
+    },
+    {
+      "text": "view",
+      "start": 9.3067,
+      "end": 9.5132,
+      "beatId": "B02",
+      "segmentId": "B02_a"
+    },
+    {
+      "text": "of",
+      "start": 9.5241,
+      "end": 9.6002,
+      "beatId": "B02",
+      "segmentId": "B02_a"
+    },
+    {
+      "text": "Meridian Street.",
+      "start": 9.611,
+      "end": 10.2741,
+      "beatId": "B02",
+      "segmentId": "B02_a"
+    },
+    {
+      "text": "Now",
+      "start": 10.3322,
+      "end": 10.7561,
+      "beatId": "B03",
+      "segmentId": "B03_a"
+    },
+    {
+      "text": "Indiana",
+      "start": 10.7887,
+      "end": 11.1691,
+      "beatId": "B03",
+      "segmentId": "B03_a"
+    },
+    {
+      "text": "Bell",
+      "start": 11.18,
+      "end": 11.3757,
+      "beatId": "B03",
+      "segmentId": "B03_a"
+    },
+    {
+      "text": "needed",
+      "start": 11.3865,
+      "end": 11.6256,
+      "beatId": "B03",
+      "segmentId": "B03_a"
+    },
+    {
+      "text": "a",
+      "start": 11.6365,
+      "end": 11.68,
+      "beatId": "B03",
+      "segmentId": "B03_a"
+    },
+    {
+      "text": "bigger",
+      "start": 11.6909,
+      "end": 11.9518,
+      "beatId": "B03",
+      "segmentId": "B03_a"
+    },
+    {
+      "text": "headquarters",
+      "start": 11.9626,
+      "end": 12.4735,
+      "beatId": "B03",
+      "segmentId": "B03_a"
+    },
+    {
+      "text": "in",
+      "start": 12.4844,
+      "end": 12.6691,
+      "beatId": "B03",
+      "segmentId": "B03_a"
+    },
+    {
+      "text": "Indianapolis.",
+      "start": 12.68,
+      "end": 13.4626,
+      "beatId": "B03",
+      "segmentId": "B03_a"
+    },
+    {
+      "text": "There",
+      "start": 13.5223,
+      "end": 13.6962,
+      "beatId": "B04",
+      "segmentId": "B04_a"
+    },
+    {
+      "text": "was",
+      "start": 13.7071,
+      "end": 13.8049,
+      "beatId": "B04",
+      "segmentId": "B04_a"
+    },
+    {
+      "text": "just",
+      "start": 13.8157,
+      "end": 14.0114,
+      "beatId": "B04",
+      "segmentId": "B04_a"
+    },
+    {
+      "text": "one",
+      "start": 14.0223,
+      "end": 14.1962,
+      "beatId": "B04",
+      "segmentId": "B04_a"
+    },
+    {
+      "text": "problem.",
+      "start": 14.2071,
+      "end": 14.5767,
+      "beatId": "B04",
+      "segmentId": "B04_a"
+    },
+    {
+      "text": "Their",
+      "start": 14.6928,
+      "end": 14.8885,
+      "beatId": "B04",
+      "segmentId": "B04_b"
+    },
+    {
+      "text": "old",
+      "start": 14.8993,
+      "end": 15.0624,
+      "beatId": "B04",
+      "segmentId": "B04_b"
+    },
+    {
+      "text": "one",
+      "start": 15.0732,
+      "end": 15.2145,
+      "beatId": "B04",
+      "segmentId": "B04_b"
+    },
+    {
+      "text": "was",
+      "start": 15.2254,
+      "end": 15.3558,
+      "beatId": "B04",
+      "segmentId": "B04_b"
+    },
+    {
+      "text": "sitting",
+      "start": 15.3667,
+      "end": 15.6276,
+      "beatId": "B04",
+      "segmentId": "B04_b"
+    },
+    {
+      "text": "on",
+      "start": 15.6385,
+      "end": 15.7254,
+      "beatId": "B04",
+      "segmentId": "B04_b"
+    },
+    {
+      "text": "the",
+      "start": 15.7362,
+      "end": 15.8015,
+      "beatId": "B04",
+      "segmentId": "B04_b"
+    },
+    {
+      "text": "spot.",
+      "start": 15.8124,
+      "end": 16.1167,
+      "beatId": "B04",
+      "segmentId": "B04_b"
+    },
+    {
+      "text": "And",
+      "start": 16.1755,
+      "end": 16.3494,
+      "beatId": "B05",
+      "segmentId": "B05_a"
+    },
+    {
+      "text": "inside",
+      "start": 16.3603,
+      "end": 16.7407,
+      "beatId": "B05",
+      "segmentId": "B05_a"
+    },
+    {
+      "text": "were",
+      "start": 16.7516,
+      "end": 16.8603,
+      "beatId": "B05",
+      "segmentId": "B05_a"
+    },
+    {
+      "text": "the",
+      "start": 16.8712,
+      "end": 16.9364,
+      "beatId": "B05",
+      "segmentId": "B05_a"
+    },
+    {
+      "text": "switchboards",
+      "start": 16.9473,
+      "end": 17.5234,
+      "beatId": "B05",
+      "segmentId": "B05_a"
+    },
+    {
+      "text": "connecting",
+      "start": 17.5342,
+      "end": 17.969,
+      "beatId": "B05",
+      "segmentId": "B05_a"
+    },
+    {
+      "text": "people's",
+      "start": 17.9799,
+      "end": 18.3059,
+      "beatId": "B05",
+      "segmentId": "B05_a"
+    },
+    {
+      "text": "phone",
+      "start": 18.3168,
+      "end": 18.5777,
+      "beatId": "B05",
+      "segmentId": "B05_a"
+    },
+    {
+      "text": "calls.",
+      "start": 18.5886,
+      "end": 18.969,
+      "beatId": "B05",
+      "segmentId": "B05_a"
+    },
+    {
+      "text": "So",
+      "start": 19.0217,
+      "end": 19.2717,
+      "beatId": "B06",
+      "segmentId": "B06_a"
+    },
+    {
+      "text": "instead",
+      "start": 19.2826,
+      "end": 19.5543,
+      "beatId": "B06",
+      "segmentId": "B06_a"
+    },
+    {
+      "text": "of",
+      "start": 19.5651,
+      "end": 19.6412,
+      "beatId": "B06",
+      "segmentId": "B06_a"
+    },
+    {
+      "text": "tearing",
+      "start": 19.6521,
+      "end": 19.9564,
+      "beatId": "B06",
+      "segmentId": "B06_a"
+    },
+    {
+      "text": "it",
+      "start": 19.9674,
+      "end": 20.0326,
+      "beatId": "B06",
+      "segmentId": "B06_a"
+    },
+    {
+      "text": "down",
+      "start": 20.0434,
+      "end": 20.3261,
+      "beatId": "B06",
+      "segmentId": "B06_a"
+    },
+    {
+      "text": "they",
+      "start": 20.3586,
+      "end": 20.4565,
+      "beatId": "B06",
+      "segmentId": "B06_a"
+    },
+    {
+      "text": "put",
+      "start": 20.4674,
+      "end": 20.6847,
+      "beatId": "B06",
+      "segmentId": "B06_a"
+    },
+    {
+      "text": "all",
+      "start": 20.6956,
+      "end": 20.9347,
+      "beatId": "B06",
+      "segmentId": "B06_a"
+    },
+    {
+      "text": "eight",
+      "start": 20.9891,
+      "end": 21.1412,
+      "beatId": "B06",
+      "segmentId": "B06_a"
+    },
+    {
+      "text": "stories",
+      "start": 21.1521,
+      "end": 21.5978,
+      "beatId": "B06",
+      "segmentId": "B06_a"
+    },
+    {
+      "text": "on",
+      "start": 21.6086,
+      "end": 21.7717,
+      "beatId": "B06",
+      "segmentId": "B06_a"
+    },
+    {
+      "text": "rollers.",
+      "start": 21.7826,
+      "end": 22.2282,
+      "beatId": "B06",
+      "segmentId": "B06_a"
+    },
+    {
+      "text": "That's",
+      "start": 22.2908,
+      "end": 22.5082,
+      "beatId": "B07",
+      "segmentId": "B07_a"
+    },
+    {
+      "text": "eleven",
+      "start": 22.5191,
+      "end": 22.8125,
+      "beatId": "B07",
+      "segmentId": "B07_a"
+    },
+    {
+      "text": "thousand",
+      "start": 22.8235,
+      "end": 23.1822,
+      "beatId": "B07",
+      "segmentId": "B07_a"
+    },
+    {
+      "text": "tons",
+      "start": 23.193,
+      "end": 23.4212,
+      "beatId": "B07",
+      "segmentId": "B07_a"
+    },
+    {
+      "text": "of",
+      "start": 23.4321,
+      "end": 23.5082,
+      "beatId": "B07",
+      "segmentId": "B07_a"
+    },
+    {
+      "text": "brick",
+      "start": 23.5191,
+      "end": 23.7039,
+      "beatId": "B07",
+      "segmentId": "B07_a"
+    },
+    {
+      "text": "and",
+      "start": 23.7147,
+      "end": 23.7908,
+      "beatId": "B07",
+      "segmentId": "B07_a"
+    },
+    {
+      "text": "steel.",
+      "start": 23.8017,
+      "end": 24.1604,
+      "beatId": "B07",
+      "segmentId": "B07_a"
+    },
+    {
+      "text": "Crews",
+      "start": 24.2315,
+      "end": 24.525,
+      "beatId": "B08",
+      "segmentId": "B08_a"
+    },
+    {
+      "text": "pushed",
+      "start": 24.5359,
+      "end": 24.7532,
+      "beatId": "B08",
+      "segmentId": "B08_a"
+    },
+    {
+      "text": "with",
+      "start": 24.7642,
+      "end": 24.862,
+      "beatId": "B08",
+      "segmentId": "B08_a"
+    },
+    {
+      "text": "jacks",
+      "start": 24.8728,
+      "end": 25.275,
+      "beatId": "B08",
+      "segmentId": "B08_a"
+    },
+    {
+      "text": "a",
+      "start": 25.3402,
+      "end": 25.3837,
+      "beatId": "B08",
+      "segmentId": "B08_a"
+    },
+    {
+      "text": "fraction",
+      "start": 25.3946,
+      "end": 25.775,
+      "beatId": "B08",
+      "segmentId": "B08_a"
+    },
+    {
+      "text": "of",
+      "start": 25.7859,
+      "end": 25.8511,
+      "beatId": "B08",
+      "segmentId": "B08_a"
+    },
+    {
+      "text": "an",
+      "start": 25.862,
+      "end": 25.9707,
+      "beatId": "B08",
+      "segmentId": "B08_a"
+    },
+    {
+      "text": "inch",
+      "start": 25.9815,
+      "end": 26.1772,
+      "beatId": "B08",
+      "segmentId": "B08_a"
+    },
+    {
+      "text": "at",
+      "start": 26.1881,
+      "end": 26.2533,
+      "beatId": "B08",
+      "segmentId": "B08_a"
+    },
+    {
+      "text": "a",
+      "start": 26.2642,
+      "end": 26.3076,
+      "beatId": "B08",
+      "segmentId": "B08_a"
+    },
+    {
+      "text": "time.",
+      "start": 26.3185,
+      "end": 26.6337,
+      "beatId": "B08",
+      "segmentId": "B08_a"
+    },
+    {
+      "text": "They",
+      "start": 26.7136,
+      "end": 26.8658,
+      "beatId": "B09",
+      "segmentId": "B09_a"
+    },
+    {
+      "text": "spliced",
+      "start": 26.8767,
+      "end": 27.2897,
+      "beatId": "B09",
+      "segmentId": "B09_a"
+    },
+    {
+      "text": "extra",
+      "start": 27.3441,
+      "end": 27.6375,
+      "beatId": "B09",
+      "segmentId": "B09_a"
+    },
+    {
+      "text": "cable",
+      "start": 27.6484,
+      "end": 27.9636,
+      "beatId": "B09",
+      "segmentId": "B09_a"
+    },
+    {
+      "text": "into",
+      "start": 27.9745,
+      "end": 28.2245,
+      "beatId": "B09",
+      "segmentId": "B09_a"
+    },
+    {
+      "text": "the",
+      "start": 28.2354,
+      "end": 28.3115,
+      "beatId": "B09",
+      "segmentId": "B09_a"
+    },
+    {
+      "text": "phone",
+      "start": 28.3224,
+      "end": 28.5615,
+      "beatId": "B09",
+      "segmentId": "B09_a"
+    },
+    {
+      "text": "lines.",
+      "start": 28.5724,
+      "end": 28.9745,
+      "beatId": "B09",
+      "segmentId": "B09_a"
+    },
+    {
+      "text": "Even",
+      "start": 29.0325,
+      "end": 29.2716,
+      "beatId": "B10",
+      "segmentId": "B10_a"
+    },
+    {
+      "text": "the",
+      "start": 29.2825,
+      "end": 29.3477,
+      "beatId": "B10",
+      "segmentId": "B10_a"
+    },
+    {
+      "text": "sidewalk",
+      "start": 29.3586,
+      "end": 29.8586,
+      "beatId": "B10",
+      "segmentId": "B10_a"
+    },
+    {
+      "text": "swung",
+      "start": 29.8695,
+      "end": 30.1304,
+      "beatId": "B10",
+      "segmentId": "B10_a"
+    },
+    {
+      "text": "around",
+      "start": 30.1412,
+      "end": 30.4347,
+      "beatId": "B10",
+      "segmentId": "B10_a"
+    },
+    {
+      "text": "to",
+      "start": 30.4456,
+      "end": 30.5108,
+      "beatId": "B10",
+      "segmentId": "B10_a"
+    },
+    {
+      "text": "follow",
+      "start": 30.5216,
+      "end": 30.8369,
+      "beatId": "B10",
+      "segmentId": "B10_a"
+    },
+    {
+      "text": "the",
+      "start": 30.8477,
+      "end": 30.9347,
+      "beatId": "B10",
+      "segmentId": "B10_a"
+    },
+    {
+      "text": "front",
+      "start": 30.9456,
+      "end": 31.1629,
+      "beatId": "B10",
+      "segmentId": "B10_a"
+    },
+    {
+      "text": "door.",
+      "start": 31.1738,
+      "end": 31.4564,
+      "beatId": "B10",
+      "segmentId": "B10_a"
+    },
+    {
+      "text": "And",
+      "start": 31.5245,
+      "end": 31.7202,
+      "beatId": "B11",
+      "segmentId": "B11_a"
+    },
+    {
+      "text": "while",
+      "start": 31.7311,
+      "end": 31.9376,
+      "beatId": "B11",
+      "segmentId": "B11_a"
+    },
+    {
+      "text": "our",
+      "start": 31.9485,
+      "end": 32.0245,
+      "beatId": "B11",
+      "segmentId": "B11_a"
+    },
+    {
+      "text": "guy",
+      "start": 32.0354,
+      "end": 32.1767,
+      "beatId": "B11",
+      "segmentId": "B11_a"
+    },
+    {
+      "text": "was",
+      "start": 32.1876,
+      "end": 32.3072,
+      "beatId": "B11",
+      "segmentId": "B11_a"
+    },
+    {
+      "text": "busy",
+      "start": 32.318,
+      "end": 32.5897,
+      "beatId": "B11",
+      "segmentId": "B11_a"
+    },
+    {
+      "text": "drinking",
+      "start": 32.6006,
+      "end": 32.9158,
+      "beatId": "B11",
+      "segmentId": "B11_a"
+    },
+    {
+      "text": "coffee",
+      "start": 32.9267,
+      "end": 33.3289,
+      "beatId": "B11",
+      "segmentId": "B11_a"
+    },
+    {
+      "text": "his",
+      "start": 33.3832,
+      "end": 33.5028,
+      "beatId": "B11",
+      "segmentId": "B11_a"
+    },
+    {
+      "text": "entire",
+      "start": 33.5137,
+      "end": 34.0245,
+      "beatId": "B11",
+      "segmentId": "B11_a"
+    },
+    {
+      "text": "office",
+      "start": 34.0354,
+      "end": 34.3506,
+      "beatId": "B11",
+      "segmentId": "B11_a"
+    },
+    {
+      "text": "rolled",
+      "start": 34.3615,
+      "end": 34.6115,
+      "beatId": "B11",
+      "segmentId": "B11_a"
+    },
+    {
+      "text": "fifty",
+      "start": 34.6224,
+      "end": 35.0028,
+      "beatId": "B11",
+      "segmentId": "B11_a"
+    },
+    {
+      "text": "two",
+      "start": 35.0137,
+      "end": 35.231,
+      "beatId": "B11",
+      "segmentId": "B11_a"
+    },
+    {
+      "text": "feet",
+      "start": 35.2419,
+      "end": 35.4485,
+      "beatId": "B11",
+      "segmentId": "B11_a"
+    },
+    {
+      "text": "south",
+      "start": 35.4593,
+      "end": 35.8615,
+      "beatId": "B11",
+      "segmentId": "B11_a"
+    },
+    {
+      "text": "turned",
+      "start": 35.9702,
+      "end": 36.242,
+      "beatId": "B11",
+      "segmentId": "B11_a"
+    },
+    {
+      "text": "ninety",
+      "start": 36.2528,
+      "end": 36.4919,
+      "beatId": "B11",
+      "segmentId": "B11_a"
+    },
+    {
+      "text": "degrees",
+      "start": 36.5028,
+      "end": 36.9919,
+      "beatId": "B11",
+      "segmentId": "B11_a"
+    },
+    {
+      "text": "then",
+      "start": 37.0572,
+      "end": 37.2311,
+      "beatId": "B11",
+      "segmentId": "B11_a"
+    },
+    {
+      "text": "slid",
+      "start": 37.2419,
+      "end": 37.4702,
+      "beatId": "B11",
+      "segmentId": "B11_a"
+    },
+    {
+      "text": "another",
+      "start": 37.4811,
+      "end": 37.7745,
+      "beatId": "B11",
+      "segmentId": "B11_a"
+    },
+    {
+      "text": "hundred",
+      "start": 37.7854,
+      "end": 38.1115,
+      "beatId": "B11",
+      "segmentId": "B11_a"
+    },
+    {
+      "text": "feet",
+      "start": 38.1224,
+      "end": 38.3724,
+      "beatId": "B11",
+      "segmentId": "B11_a"
+    },
+    {
+      "text": "west.",
+      "start": 38.3832,
+      "end": 38.7311,
+      "beatId": "B11",
+      "segmentId": "B11_a"
+    },
+    {
+      "text": "The",
+      "start": 38.7976,
+      "end": 38.9389,
+      "beatId": "B12",
+      "segmentId": "B12_a"
+    },
+    {
+      "text": "whole",
+      "start": 38.9497,
+      "end": 39.1236,
+      "beatId": "B12",
+      "segmentId": "B12_a"
+    },
+    {
+      "text": "move",
+      "start": 39.1345,
+      "end": 39.2976,
+      "beatId": "B12",
+      "segmentId": "B12_a"
+    },
+    {
+      "text": "took",
+      "start": 39.3084,
+      "end": 39.4715,
+      "beatId": "B12",
+      "segmentId": "B12_a"
+    },
+    {
+      "text": "about",
+      "start": 39.4824,
+      "end": 39.6563,
+      "beatId": "B12",
+      "segmentId": "B12_a"
+    },
+    {
+      "text": "a",
+      "start": 39.6671,
+      "end": 39.7071,
+      "beatId": "B12",
+      "segmentId": "B12_a"
+    },
+    {
+      "text": "month.",
+      "start": 39.6997,
+      "end": 39.9932,
+      "beatId": "B12",
+      "segmentId": "B12_a"
+    },
+    {
+      "text": "The",
+      "start": 40.0501,
+      "end": 40.1805,
+      "beatId": "B13",
+      "segmentId": "B13_a"
+    },
+    {
+      "text": "phones",
+      "start": 40.1914,
+      "end": 40.4848,
+      "beatId": "B13",
+      "segmentId": "B13_a"
+    },
+    {
+      "text": "worked",
+      "start": 40.4957,
+      "end": 40.7131,
+      "beatId": "B13",
+      "segmentId": "B13_a"
+    },
+    {
+      "text": "the",
+      "start": 40.724,
+      "end": 40.7892,
+      "beatId": "B13",
+      "segmentId": "B13_a"
+    },
+    {
+      "text": "entire",
+      "start": 40.8001,
+      "end": 41.1914,
+      "beatId": "B13",
+      "segmentId": "B13_a"
+    },
+    {
+      "text": "time.",
+      "start": 41.2022,
+      "end": 41.5066,
+      "beatId": "B13",
+      "segmentId": "B13_a"
+    },
+    {
+      "text": "Then",
+      "start": 41.6295,
+      "end": 41.8468,
+      "beatId": "B14",
+      "segmentId": "B14_a"
+    },
+    {
+      "text": "he",
+      "start": 41.8577,
+      "end": 41.9773,
+      "beatId": "B14",
+      "segmentId": "B14_a"
+    },
+    {
+      "text": "looked",
+      "start": 41.9882,
+      "end": 42.173,
+      "beatId": "B14",
+      "segmentId": "B14_a"
+    },
+    {
+      "text": "out",
+      "start": 42.1838,
+      "end": 42.3034,
+      "beatId": "B14",
+      "segmentId": "B14_a"
+    },
+    {
+      "text": "the",
+      "start": 42.3142,
+      "end": 42.3903,
+      "beatId": "B14",
+      "segmentId": "B14_a"
+    },
+    {
+      "text": "window.",
+      "start": 42.4012,
+      "end": 42.7382,
+      "beatId": "B14",
+      "segmentId": "B14_a"
+    },
+    {
+      "text": "Operator?",
+      "start": 42.9955,
+      "end": 43.5282,
+      "beatId": "B15",
+      "segmentId": "B15_a"
+    },
+    {
+      "text": "I'd",
+      "start": 43.7211,
+      "end": 43.9276,
+      "beatId": "B15",
+      "segmentId": "B15_b"
+    },
+    {
+      "text": "like",
+      "start": 43.9385,
+      "end": 44.0581,
+      "beatId": "B15",
+      "segmentId": "B15_b"
+    },
+    {
+      "text": "to",
+      "start": 44.0689,
+      "end": 44.145,
+      "beatId": "B15",
+      "segmentId": "B15_b"
+    },
+    {
+      "text": "report",
+      "start": 44.1559,
+      "end": 44.4494,
+      "beatId": "B15",
+      "segmentId": "B15_b"
+    },
+    {
+      "text": "a",
+      "start": 44.4602,
+      "end": 44.5002,
+      "beatId": "B15",
+      "segmentId": "B15_b"
+    },
+    {
+      "text": "missing",
+      "start": 44.4929,
+      "end": 44.7537,
+      "beatId": "B15",
+      "segmentId": "B15_b"
+    },
+    {
+      "text": "street.",
+      "start": 44.7646,
+      "end": 45.058,
+      "beatId": "B15",
+      "segmentId": "B15_b"
+    }
+  ],
+  "captions": [
+    {
+      "text": "In nineteen",
+      "start": 0.025,
+      "end": 0.5752,
+      "beatId": "B01",
+      "wordIndices": [
+        0,
+        1
+      ]
+    },
+    {
+      "text": "thirty engineers",
+      "start": 0.5902,
+      "end": 1.4774,
+      "beatId": "B01",
+      "wordIndices": [
+        2,
+        3
+      ]
+    },
+    {
+      "text": "picked up an",
+      "start": 1.4924,
+      "end": 1.923,
+      "beatId": "B01",
+      "wordIndices": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "text": "entire office",
+      "start": 1.938,
+      "end": 2.6839,
+      "beatId": "B01",
+      "wordIndices": [
+        7,
+        8
+      ]
+    },
+    {
+      "text": "building turned",
+      "start": 2.6989,
+      "end": 3.2926,
+      "beatId": "B01",
+      "wordIndices": [
+        9,
+        10
+      ]
+    },
+    {
+      "text": "it sideways,",
+      "start": 3.3076,
+      "end": 4.028,
+      "beatId": "B01",
+      "wordIndices": [
+        11,
+        12
+      ]
+    },
+    {
+      "text": "and the people",
+      "start": 4.043,
+      "end": 4.5498,
+      "beatId": "B01",
+      "wordIndices": [
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "text": "inside kept",
+      "start": 4.5648,
+      "end": 5.2128,
+      "beatId": "B01",
+      "wordIndices": [
+        16,
+        17
+      ]
+    },
+    {
+      "text": "working.",
+      "start": 5.2278,
+      "end": 5.5865,
+      "beatId": "B01",
+      "wordIndices": [
+        18
+      ]
+    },
+    {
+      "text": "Imagine you're",
+      "start": 5.6828,
+      "end": 6.2547,
+      "beatId": "B02",
+      "wordIndices": [
+        19,
+        20
+      ]
+    },
+    {
+      "text": "this guy",
+      "start": 6.2697,
+      "end": 6.6719,
+      "beatId": "B02",
+      "wordIndices": [
+        21,
+        22
+      ]
+    },
+    {
+      "text": "Every morning",
+      "start": 6.9806,
+      "end": 7.6504,
+      "beatId": "B02",
+      "wordIndices": [
+        23,
+        24
+      ]
+    },
+    {
+      "text": "same desk",
+      "start": 7.6654,
+      "end": 8.3352,
+      "beatId": "B02",
+      "wordIndices": [
+        25,
+        26
+      ]
+    },
+    {
+      "text": "same coffee",
+      "start": 8.3502,
+      "end": 9.0417,
+      "beatId": "B02",
+      "wordIndices": [
+        27,
+        28
+      ]
+    },
+    {
+      "text": "same view",
+      "start": 9.0567,
+      "end": 9.5091,
+      "beatId": "B02",
+      "wordIndices": [
+        29,
+        30
+      ]
+    },
+    {
+      "text": "of",
+      "start": 9.5241,
+      "end": 9.596,
+      "beatId": "B02",
+      "wordIndices": [
+        31
+      ]
+    },
+    {
+      "text": "Meridian Street.",
+      "start": 9.611,
+      "end": 10.2741,
+      "beatId": "B02",
+      "wordIndices": [
+        32
+      ]
+    },
+    {
+      "text": "Now Indiana",
+      "start": 10.3322,
+      "end": 11.165,
+      "beatId": "B03",
+      "wordIndices": [
+        33,
+        34
+      ]
+    },
+    {
+      "text": "Bell needed",
+      "start": 11.18,
+      "end": 11.6215,
+      "beatId": "B03",
+      "wordIndices": [
+        35,
+        36
+      ]
+    },
+    {
+      "text": "a bigger",
+      "start": 11.6365,
+      "end": 11.9476,
+      "beatId": "B03",
+      "wordIndices": [
+        37,
+        38
+      ]
+    },
+    {
+      "text": "headquarters in",
+      "start": 11.9626,
+      "end": 12.665,
+      "beatId": "B03",
+      "wordIndices": [
+        39,
+        40
+      ]
+    },
+    {
+      "text": "Indianapolis.",
+      "start": 12.68,
+      "end": 13.4626,
+      "beatId": "B03",
+      "wordIndices": [
+        41
+      ]
+    },
+    {
+      "text": "There was just",
+      "start": 13.5223,
+      "end": 14.0073,
+      "beatId": "B04",
+      "wordIndices": [
+        42,
+        43,
+        44
+      ]
+    },
+    {
+      "text": "one problem.",
+      "start": 14.0223,
+      "end": 14.6778,
+      "beatId": "B04",
+      "wordIndices": [
+        45,
+        46
+      ]
+    },
+    {
+      "text": "Their old",
+      "start": 14.6928,
+      "end": 15.0582,
+      "beatId": "B04",
+      "wordIndices": [
+        47,
+        48
+      ]
+    },
+    {
+      "text": "one was sitting",
+      "start": 15.0732,
+      "end": 15.6235,
+      "beatId": "B04",
+      "wordIndices": [
+        49,
+        50,
+        51
+      ]
+    },
+    {
+      "text": "on the spot.",
+      "start": 15.6385,
+      "end": 16.1167,
+      "beatId": "B04",
+      "wordIndices": [
+        52,
+        53,
+        54
+      ]
+    },
+    {
+      "text": "And inside were",
+      "start": 16.1755,
+      "end": 16.8562,
+      "beatId": "B05",
+      "wordIndices": [
+        55,
+        56,
+        57
+      ]
+    },
+    {
+      "text": "the switchboards",
+      "start": 16.8712,
+      "end": 17.5192,
+      "beatId": "B05",
+      "wordIndices": [
+        58,
+        59
+      ]
+    },
+    {
+      "text": "connecting",
+      "start": 17.5342,
+      "end": 17.9649,
+      "beatId": "B05",
+      "wordIndices": [
+        60
+      ]
+    },
+    {
+      "text": "people's phone",
+      "start": 17.9799,
+      "end": 18.5736,
+      "beatId": "B05",
+      "wordIndices": [
+        61,
+        62
+      ]
+    },
+    {
+      "text": "calls.",
+      "start": 18.5886,
+      "end": 18.969,
+      "beatId": "B05",
+      "wordIndices": [
+        63
+      ]
+    },
+    {
+      "text": "So instead",
+      "start": 19.0217,
+      "end": 19.5501,
+      "beatId": "B06",
+      "wordIndices": [
+        64,
+        65
+      ]
+    },
+    {
+      "text": "of tearing it",
+      "start": 19.5651,
+      "end": 20.0284,
+      "beatId": "B06",
+      "wordIndices": [
+        66,
+        67,
+        68
+      ]
+    },
+    {
+      "text": "down they",
+      "start": 20.0434,
+      "end": 20.4524,
+      "beatId": "B06",
+      "wordIndices": [
+        69,
+        70
+      ]
+    },
+    {
+      "text": "put all eight",
+      "start": 20.4674,
+      "end": 21.1371,
+      "beatId": "B06",
+      "wordIndices": [
+        71,
+        72,
+        73
+      ]
+    },
+    {
+      "text": "stories on",
+      "start": 21.1521,
+      "end": 21.7676,
+      "beatId": "B06",
+      "wordIndices": [
+        74,
+        75
+      ]
+    },
+    {
+      "text": "rollers.",
+      "start": 21.7826,
+      "end": 22.2282,
+      "beatId": "B06",
+      "wordIndices": [
+        76
+      ]
+    },
+    {
+      "text": "That's eleven",
+      "start": 22.2908,
+      "end": 22.8085,
+      "beatId": "B07",
+      "wordIndices": [
+        77,
+        78
+      ]
+    },
+    {
+      "text": "thousand tons",
+      "start": 22.8235,
+      "end": 23.4171,
+      "beatId": "B07",
+      "wordIndices": [
+        79,
+        80
+      ]
+    },
+    {
+      "text": "of brick and",
+      "start": 23.4321,
+      "end": 23.7867,
+      "beatId": "B07",
+      "wordIndices": [
+        81,
+        82,
+        83
+      ]
+    },
+    {
+      "text": "steel.",
+      "start": 23.8017,
+      "end": 24.1604,
+      "beatId": "B07",
+      "wordIndices": [
+        84
+      ]
+    },
+    {
+      "text": "Crews pushed",
+      "start": 24.2315,
+      "end": 24.7492,
+      "beatId": "B08",
+      "wordIndices": [
+        85,
+        86
+      ]
+    },
+    {
+      "text": "with jacks",
+      "start": 24.7642,
+      "end": 25.3252,
+      "beatId": "B08",
+      "wordIndices": [
+        87,
+        88
+      ]
+    },
+    {
+      "text": "a fraction of",
+      "start": 25.3402,
+      "end": 25.847,
+      "beatId": "B08",
+      "wordIndices": [
+        89,
+        90,
+        91
+      ]
+    },
+    {
+      "text": "an inch at",
+      "start": 25.862,
+      "end": 26.2492,
+      "beatId": "B08",
+      "wordIndices": [
+        92,
+        93,
+        94
+      ]
+    },
+    {
+      "text": "a time.",
+      "start": 26.2642,
+      "end": 26.6337,
+      "beatId": "B08",
+      "wordIndices": [
+        95,
+        96
+      ]
+    },
+    {
+      "text": "They spliced",
+      "start": 26.7136,
+      "end": 27.3291,
+      "beatId": "B09",
+      "wordIndices": [
+        97,
+        98
+      ]
+    },
+    {
+      "text": "extra cable",
+      "start": 27.3441,
+      "end": 27.9595,
+      "beatId": "B09",
+      "wordIndices": [
+        99,
+        100
+      ]
+    },
+    {
+      "text": "into the phone",
+      "start": 27.9745,
+      "end": 28.5574,
+      "beatId": "B09",
+      "wordIndices": [
+        101,
+        102,
+        103
+      ]
+    },
+    {
+      "text": "lines.",
+      "start": 28.5724,
+      "end": 28.9745,
+      "beatId": "B09",
+      "wordIndices": [
+        104
+      ]
+    },
+    {
+      "text": "Even the",
+      "start": 29.0325,
+      "end": 29.3436,
+      "beatId": "B10",
+      "wordIndices": [
+        105,
+        106
+      ]
+    },
+    {
+      "text": "sidewalk swung",
+      "start": 29.3586,
+      "end": 30.1262,
+      "beatId": "B10",
+      "wordIndices": [
+        107,
+        108
+      ]
+    },
+    {
+      "text": "around to",
+      "start": 30.1412,
+      "end": 30.5066,
+      "beatId": "B10",
+      "wordIndices": [
+        109,
+        110
+      ]
+    },
+    {
+      "text": "follow the",
+      "start": 30.5216,
+      "end": 30.9306,
+      "beatId": "B10",
+      "wordIndices": [
+        111,
+        112
+      ]
+    },
+    {
+      "text": "front door.",
+      "start": 30.9456,
+      "end": 31.4564,
+      "beatId": "B10",
+      "wordIndices": [
+        113,
+        114
+      ]
+    },
+    {
+      "text": "And while our",
+      "start": 31.5245,
+      "end": 32.0204,
+      "beatId": "B11",
+      "wordIndices": [
+        115,
+        116,
+        117
+      ]
+    },
+    {
+      "text": "guy was busy",
+      "start": 32.0354,
+      "end": 32.5856,
+      "beatId": "B11",
+      "wordIndices": [
+        118,
+        119,
+        120
+      ]
+    },
+    {
+      "text": "drinking coffee",
+      "start": 32.6006,
+      "end": 33.3682,
+      "beatId": "B11",
+      "wordIndices": [
+        121,
+        122
+      ]
+    },
+    {
+      "text": "his entire",
+      "start": 33.3832,
+      "end": 34.0204,
+      "beatId": "B11",
+      "wordIndices": [
+        123,
+        124
+      ]
+    },
+    {
+      "text": "office rolled",
+      "start": 34.0354,
+      "end": 34.6074,
+      "beatId": "B11",
+      "wordIndices": [
+        125,
+        126
+      ]
+    },
+    {
+      "text": "fifty two",
+      "start": 34.6224,
+      "end": 35.2269,
+      "beatId": "B11",
+      "wordIndices": [
+        127,
+        128
+      ]
+    },
+    {
+      "text": "feet south",
+      "start": 35.2419,
+      "end": 35.9552,
+      "beatId": "B11",
+      "wordIndices": [
+        129,
+        130
+      ]
+    },
+    {
+      "text": "turned ninety",
+      "start": 35.9702,
+      "end": 36.4878,
+      "beatId": "B11",
+      "wordIndices": [
+        131,
+        132
+      ]
+    },
+    {
+      "text": "degrees then",
+      "start": 36.5028,
+      "end": 37.2269,
+      "beatId": "B11",
+      "wordIndices": [
+        133,
+        134
+      ]
+    },
+    {
+      "text": "slid another",
+      "start": 37.2419,
+      "end": 37.7704,
+      "beatId": "B11",
+      "wordIndices": [
+        135,
+        136
+      ]
+    },
+    {
+      "text": "hundred feet",
+      "start": 37.7854,
+      "end": 38.3682,
+      "beatId": "B11",
+      "wordIndices": [
+        137,
+        138
+      ]
+    },
+    {
+      "text": "west.",
+      "start": 38.3832,
+      "end": 38.7311,
+      "beatId": "B11",
+      "wordIndices": [
+        139
+      ]
+    },
+    {
+      "text": "The whole move",
+      "start": 38.7976,
+      "end": 39.2934,
+      "beatId": "B12",
+      "wordIndices": [
+        140,
+        141,
+        142
+      ]
+    },
+    {
+      "text": "took about",
+      "start": 39.3084,
+      "end": 39.6521,
+      "beatId": "B12",
+      "wordIndices": [
+        143,
+        144
+      ]
+    },
+    {
+      "text": "a month.",
+      "start": 39.6671,
+      "end": 39.9932,
+      "beatId": "B12",
+      "wordIndices": [
+        145,
+        146
+      ]
+    },
+    {
+      "text": "The phones",
+      "start": 40.0501,
+      "end": 40.4807,
+      "beatId": "B13",
+      "wordIndices": [
+        147,
+        148
+      ]
+    },
+    {
+      "text": "worked the",
+      "start": 40.4957,
+      "end": 40.7851,
+      "beatId": "B13",
+      "wordIndices": [
+        149,
+        150
+      ]
+    },
+    {
+      "text": "entire time.",
+      "start": 40.8001,
+      "end": 41.5066,
+      "beatId": "B13",
+      "wordIndices": [
+        151,
+        152
+      ]
+    },
+    {
+      "text": "Then he",
+      "start": 41.6295,
+      "end": 41.9732,
+      "beatId": "B14",
+      "wordIndices": [
+        153,
+        154
+      ]
+    },
+    {
+      "text": "looked out the",
+      "start": 41.9882,
+      "end": 42.3862,
+      "beatId": "B14",
+      "wordIndices": [
+        155,
+        156,
+        157
+      ]
+    },
+    {
+      "text": "window.",
+      "start": 42.4012,
+      "end": 42.7382,
+      "beatId": "B14",
+      "wordIndices": [
+        158
+      ]
+    },
+    {
+      "text": "Operator?",
+      "start": 42.9955,
+      "end": 43.5282,
+      "beatId": "B15",
+      "wordIndices": [
+        159
+      ]
+    },
+    {
+      "text": "I'd like",
+      "start": 43.7211,
+      "end": 44.0539,
+      "beatId": "B15",
+      "wordIndices": [
+        160,
+        161
+      ]
+    },
+    {
+      "text": "to report a",
+      "start": 44.0689,
+      "end": 44.4929,
+      "beatId": "B15",
+      "wordIndices": [
+        162,
+        163,
+        164
+      ]
+    },
+    {
+      "text": "missing street.",
+      "start": 44.4929,
+      "end": 45.058,
+      "beatId": "B15",
+      "wordIndices": [
+        165,
+        166
+      ]
+    }
+  ]
+}

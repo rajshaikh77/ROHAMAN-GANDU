@@ -1,0 +1,9 @@
+{
+  "name":"short-form-studio",
+  "private":true,
+  "version":"1.0.0",
+  "type":"module",
+  "scripts":{"dev":"vite --host 127.0.0.1","build":"vite build","test":"node scripts/test.mjs","qa":"python scripts/studio.py qa","render":"python scripts/studio.py render"},
+  "dependencies":{"three":"0.186.1"},
+  "devDependencies":{"vite":"6.4.6"}
+}

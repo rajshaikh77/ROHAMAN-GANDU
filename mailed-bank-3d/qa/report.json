@@ -1,0 +1,16 @@
+{
+  "size": [
+    1080,
+    1920
+  ],
+  "beats": 20,
+  "snapshots": 62,
+  "reverseTests": 20,
+  "mismatches": [],
+  "captionsTested": 191,
+  "captionFailures": [],
+  "errors": [],
+  "warnings": [],
+  "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 (0x00002D05) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "elapsed": 8.09
+}

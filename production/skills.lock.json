@@ -1,0 +1,22 @@
+{
+  "scope": "project",
+  "backup": "before-skills.zip",
+  "files": {
+    ".agents/skills/shot-director/SKILL.md": {
+      "before": "c47525f6c0a4088c7cefd9b8724b7f64af9711f2e3a945389396e442b8c5ad60",
+      "after": "aba154ae0d09399ddbef02dd004ca1135e0710264cdc1740fcf7aa267beaf5a5"
+    },
+    ".agents/skills/shot-director/references/review.md": {
+      "before": "56021c4505bd2f058705b4ed1aa1c95cb817eb770a4ee69f857ea2154556bbe8",
+      "after": "aee63bfd832ffec4ee6fd1c256d08f7901724563a37f95ed45df8bd8dc89a960"
+    },
+    ".agents/skills/threejs-animation/SKILL.md": {
+      "before": "0ab1b79cb977a1b5b03b247f9ef677acc76c3ee80d42904afb1b66838a19c481",
+      "after": "72c29661af31db39bdb4006bd87da24dbe09be3eb52621ac37554c5c3ee5f06f"
+    },
+    ".agents/skills/webapp-testing/SKILL.md": {
+      "before": "7238361972afdb4cc17445a235c82a0ee9ea6428f6aaaaa99011f6606b0be5ef",
+      "after": "06d54a9da095c5f8ebbfc076ff5b95ed7ad4e6920262652d93cbffc73aaa58b7"
+    }
+  }
+}

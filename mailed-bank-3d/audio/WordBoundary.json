@@ -1,0 +1,952 @@
+[
+ {
+  "text": "This",
+  "offset": 1000000,
+  "duration": 2240410
+ },
+ {
+  "text": "man",
+  "offset": 3358330,
+  "duration": 2358330
+ },
+ {
+  "text": "needed",
+  "offset": 5835000,
+  "duration": 2358330
+ },
+ {
+  "text": "to",
+  "offset": 8311250,
+  "duration": 943330
+ },
+ {
+  "text": "build",
+  "offset": 9372500,
+  "duration": 2240410
+ },
+ {
+  "text": "a",
+  "offset": 11731250,
+  "duration": 471659
+ },
+ {
+  "text": "bank",
+  "offset": 12320830,
+  "duration": 3065830
+ },
+ {
+  "text": "So",
+  "offset": 18778330,
+  "duration": 2594160
+ },
+ {
+  "text": "he",
+  "offset": 21490410,
+  "duration": 1061250
+ },
+ {
+  "text": "bought",
+  "offset": 22670000,
+  "duration": 2122500
+ },
+ {
+  "text": "stamps",
+  "offset": 24910410,
+  "duration": 4952910
+ },
+ {
+  "text": "In",
+  "offset": 33282910,
+  "duration": 1768750
+ },
+ {
+  "text": "nineteen",
+  "offset": 35170000,
+  "duration": 3655830
+ },
+ {
+  "text": "sixteen",
+  "offset": 38943330,
+  "duration": 5896250
+ },
+ {
+  "text": "Vernal, Utah",
+  "offset": 45782910,
+  "duration": 9316249
+ },
+ {
+  "text": "had",
+  "offset": 55570830,
+  "duration": 1415000
+ },
+ {
+  "text": "a",
+  "offset": 57103750,
+  "duration": 471659
+ },
+ {
+  "text": "slight",
+  "offset": 57693330,
+  "duration": 3184160
+ },
+ {
+  "text": "delivery",
+  "offset": 60995410,
+  "duration": 3655830
+ },
+ {
+  "text": "problem",
+  "offset": 64768750,
+  "duration": 4127500
+ },
+ {
+  "text": "The",
+  "offset": 72315830,
+  "duration": 1650830
+ },
+ {
+  "text": "railroad",
+  "offset": 74085000,
+  "duration": 4245410
+ },
+ {
+  "text": "stopped",
+  "offset": 78447910,
+  "duration": 3302080
+ },
+ {
+  "text": "well",
+  "offset": 81867910,
+  "duration": 1886660
+ },
+ {
+  "text": "short",
+  "offset": 83872500,
+  "duration": 2594160
+ },
+ {
+  "text": "of",
+  "offset": 86585000,
+  "duration": 707500
+ },
+ {
+  "text": "town",
+  "offset": 87410410,
+  "duration": 3655830
+ },
+ {
+  "text": "And",
+  "offset": 94485830,
+  "duration": 1650830
+ },
+ {
+  "text": "the",
+  "offset": 96254580,
+  "duration": 825410
+ },
+ {
+  "text": "banker",
+  "offset": 97197910,
+  "duration": 3655830
+ },
+ {
+  "text": "wanted",
+  "offset": 100971660,
+  "duration": 2358330
+ },
+ {
+  "text": "fifteen",
+  "offset": 103447910,
+  "duration": 4245410
+ },
+ {
+  "text": "thousand",
+  "offset": 107811250,
+  "duration": 4127500
+ },
+ {
+  "text": "red",
+  "offset": 112056660,
+  "duration": 2240410
+ },
+ {
+  "text": "bricks",
+  "offset": 114415000,
+  "duration": 2830000
+ },
+ {
+  "text": "for",
+  "offset": 117363330,
+  "duration": 1061250
+ },
+ {
+  "text": "the",
+  "offset": 118542500,
+  "duration": 707500
+ },
+ {
+  "text": "front",
+  "offset": 119367910,
+  "duration": 2476250
+ },
+ {
+  "text": "of",
+  "offset": 121962080,
+  "duration": 471659
+ },
+ {
+  "text": "his",
+  "offset": 122552080,
+  "duration": 1179160
+ },
+ {
+  "text": "bank",
+  "offset": 123849160,
+  "duration": 2947910
+ },
+ {
+  "text": "Hauling",
+  "offset": 130217080,
+  "duration": 3655830
+ },
+ {
+  "text": "them",
+  "offset": 133990410,
+  "duration": 1179160
+ },
+ {
+  "text": "by",
+  "offset": 135287910,
+  "duration": 1179160
+ },
+ {
+  "text": "wagon",
+  "offset": 136585000,
+  "duration": 4363330
+ },
+ {
+  "text": "would",
+  "offset": 141066250,
+  "duration": 1179160
+ },
+ {
+  "text": "cost",
+  "offset": 142363330,
+  "duration": 3184160
+ },
+ {
+  "text": "four",
+  "offset": 145665000,
+  "duration": 2476250
+ },
+ {
+  "text": "times",
+  "offset": 148259580,
+  "duration": 3184160
+ },
+ {
+  "text": "what",
+  "offset": 151561250,
+  "duration": 1179160
+ },
+ {
+  "text": "the",
+  "offset": 152858330,
+  "duration": 707500
+ },
+ {
+  "text": "bricks",
+  "offset": 153684160,
+  "duration": 2240410
+ },
+ {
+  "text": "cost",
+  "offset": 156042500,
+  "duration": 4245410
+ },
+ {
+  "text": "Then",
+  "offset": 163707500,
+  "duration": 2358330
+ },
+ {
+  "text": "he",
+  "offset": 166184160,
+  "duration": 1532910
+ },
+ {
+  "text": "remembered",
+  "offset": 167835000,
+  "duration": 4009580
+ },
+ {
+  "text": "who",
+  "offset": 171962080,
+  "duration": 1650830
+ },
+ {
+  "text": "already",
+  "offset": 173731250,
+  "duration": 3891660
+ },
+ {
+  "text": "made",
+  "offset": 177740410,
+  "duration": 1886660
+ },
+ {
+  "text": "the",
+  "offset": 179745410,
+  "duration": 707500
+ },
+ {
+  "text": "trip",
+  "offset": 180570830,
+  "duration": 3065830
+ },
+ {
+  "text": "The",
+  "offset": 187056660,
+  "duration": 1415000
+ },
+ {
+  "text": "United",
+  "offset": 188589580,
+  "duration": 3773750
+ },
+ {
+  "text": "States",
+  "offset": 192481250,
+  "duration": 3302080
+ },
+ {
+  "text": "Post",
+  "offset": 195900830,
+  "duration": 3184160
+ },
+ {
+  "text": "Office",
+  "offset": 199202910,
+  "duration": 4599160
+ },
+ {
+  "text": "And",
+  "offset": 207221660,
+  "duration": 2004580
+ },
+ {
+  "text": "postage",
+  "offset": 209344160,
+  "duration": 4127500
+ },
+ {
+  "text": "was",
+  "offset": 213589580,
+  "duration": 1297080
+ },
+ {
+  "text": "cheap",
+  "offset": 215004580,
+  "duration": 3302080
+ },
+ {
+  "text": "There",
+  "offset": 221726250,
+  "duration": 1768750
+ },
+ {
+  "text": "was",
+  "offset": 223613330,
+  "duration": 1179160
+ },
+ {
+  "text": "just",
+  "offset": 224910410,
+  "duration": 1886660
+ },
+ {
+  "text": "one",
+  "offset": 226915000,
+  "duration": 2240410
+ },
+ {
+  "text": "tiny",
+  "offset": 229273750,
+  "duration": 3420000
+ },
+ {
+  "text": "detail",
+  "offset": 232811250,
+  "duration": 4835000
+ },
+ {
+  "text": "in",
+  "offset": 237764160,
+  "duration": 1061250
+ },
+ {
+  "text": "the",
+  "offset": 238943330,
+  "duration": 707500
+ },
+ {
+  "text": "rules",
+  "offset": 239768750,
+  "duration": 4363330
+ },
+ {
+  "text": "A",
+  "offset": 247552080,
+  "duration": 1532910
+ },
+ {
+  "text": "package",
+  "offset": 249202910,
+  "duration": 3655830
+ },
+ {
+  "text": "could",
+  "offset": 252976250,
+  "duration": 1415000
+ },
+ {
+  "text": "weigh",
+  "offset": 254509580,
+  "duration": 1415000
+ },
+ {
+  "text": "up",
+  "offset": 256042500,
+  "duration": 1061250
+ },
+ {
+  "text": "to",
+  "offset": 257221660,
+  "duration": 943330
+ },
+ {
+  "text": "fifty",
+  "offset": 258282910,
+  "duration": 3065830
+ },
+ {
+  "text": "pounds",
+  "offset": 261467080,
+  "duration": 5070830
+ },
+ {
+  "text": "The",
+  "offset": 269957500,
+  "duration": 1532910
+ },
+ {
+  "text": "banker",
+  "offset": 271608330,
+  "duration": 3065830
+ },
+ {
+  "text": "read",
+  "offset": 274792500,
+  "duration": 1532910
+ },
+ {
+  "text": "that",
+  "offset": 276443330,
+  "duration": 1297080
+ },
+ {
+  "text": "again",
+  "offset": 277858330,
+  "duration": 3891660
+ },
+ {
+  "text": "A",
+  "offset": 285170000,
+  "duration": 1650830
+ },
+ {
+  "text": "package",
+  "offset": 286938750,
+  "duration": 4717080
+ },
+ {
+  "text": "So",
+  "offset": 295075410,
+  "duration": 2476250
+ },
+ {
+  "text": "the",
+  "offset": 297670000,
+  "duration": 825410
+ },
+ {
+  "text": "supplier",
+  "offset": 298613330,
+  "duration": 4835000
+ },
+ {
+  "text": "wrapped",
+  "offset": 303566250,
+  "duration": 2712080
+ },
+ {
+  "text": "each",
+  "offset": 306632080,
+  "duration": 1886660
+ },
+ {
+  "text": "brick",
+  "offset": 308636660,
+  "duration": 2476250
+ },
+ {
+  "text": "in",
+  "offset": 311231250,
+  "duration": 1061250
+ },
+ {
+  "text": "paper",
+  "offset": 312410410,
+  "duration": 4481250
+ },
+ {
+  "text": "packed",
+  "offset": 317481250,
+  "duration": 2947910
+ },
+ {
+  "text": "ten",
+  "offset": 320547080,
+  "duration": 2358330
+ },
+ {
+  "text": "into",
+  "offset": 323023750,
+  "duration": 3184160
+ },
+ {
+  "text": "a",
+  "offset": 326325410,
+  "duration": 471659
+ },
+ {
+  "text": "wooden",
+  "offset": 326915000,
+  "duration": 2830000
+ },
+ {
+  "text": "crate",
+  "offset": 329863330,
+  "duration": 3537910
+ },
+ {
+  "text": "and",
+  "offset": 334226250,
+  "duration": 1061250
+ },
+ {
+  "text": "put",
+  "offset": 335405830,
+  "duration": 1886660
+ },
+ {
+  "text": "it",
+  "offset": 337410410,
+  "duration": 943330
+ },
+ {
+  "text": "on",
+  "offset": 338471660,
+  "duration": 1297080
+ },
+ {
+  "text": "the",
+  "offset": 339886660,
+  "duration": 707500
+ },
+ {
+  "text": "scale",
+  "offset": 340712080,
+  "duration": 3655830
+ },
+ {
+  "text": "Fifty",
+  "offset": 347787910,
+  "duration": 3773750
+ },
+ {
+  "text": "pounds",
+  "offset": 351679160,
+  "duration": 4952910
+ },
+ {
+  "text": "The",
+  "offset": 360052080,
+  "duration": 1532910
+ },
+ {
+  "text": "clerk",
+  "offset": 361702910,
+  "duration": 2712080
+ },
+ {
+  "text": "could",
+  "offset": 364532910,
+  "duration": 1179160
+ },
+ {
+  "text": "accept",
+  "offset": 365830410,
+  "duration": 3302080
+ },
+ {
+  "text": "that",
+  "offset": 369250000,
+  "duration": 2122500
+ },
+ {
+  "text": "Which",
+  "offset": 374792500,
+  "duration": 2240410
+ },
+ {
+  "text": "was",
+  "offset": 377150830,
+  "duration": 1297080
+ },
+ {
+  "text": "fortunate",
+  "offset": 378566250,
+  "duration": 4363330
+ },
+ {
+  "text": "Because",
+  "offset": 386349160,
+  "duration": 3184160
+ },
+ {
+  "text": "here",
+  "offset": 389650830,
+  "duration": 1532910
+ },
+ {
+  "text": "came",
+  "offset": 391302080,
+  "duration": 2240410
+ },
+ {
+  "text": "the",
+  "offset": 393660410,
+  "duration": 943330
+ },
+ {
+  "text": "other",
+  "offset": 394721660,
+  "duration": 2358330
+ },
+ {
+  "text": "fourteen",
+  "offset": 397198330,
+  "duration": 4481250
+ },
+ {
+  "text": "hundred",
+  "offset": 401797080,
+  "duration": 3891660
+ },
+ {
+  "text": "and",
+  "offset": 405806660,
+  "duration": 1179160
+ },
+ {
+  "text": "ninety",
+  "offset": 407103750,
+  "duration": 2476250
+ },
+ {
+  "text": "nine",
+  "offset": 409698330,
+  "duration": 3184160
+ },
+ {
+  "text": "Over",
+  "offset": 416302080,
+  "duration": 3065830
+ },
+ {
+  "text": "thirty",
+  "offset": 419485830,
+  "duration": 2830000
+ },
+ {
+  "text": "seven",
+  "offset": 422434160,
+  "duration": 3184160
+ },
+ {
+  "text": "tons",
+  "offset": 425735830,
+  "duration": 2947910
+ },
+ {
+  "text": "of",
+  "offset": 428802080,
+  "duration": 707500
+ },
+ {
+  "text": "mail",
+  "offset": 429627500,
+  "duration": 3065830
+ },
+ {
+  "text": "started",
+  "offset": 432811250,
+  "duration": 3891660
+ },
+ {
+  "text": "moving",
+  "offset": 436820830,
+  "duration": 2830000
+ },
+ {
+  "text": "toward",
+  "offset": 439768750,
+  "duration": 2947910
+ },
+ {
+  "text": "Vernal",
+  "offset": 442835000,
+  "duration": 3420000
+ },
+ {
+  "text": "The",
+  "offset": 449674580,
+  "duration": 1532910
+ },
+ {
+  "text": "two",
+  "offset": 451325410,
+  "duration": 1768750
+ },
+ {
+  "text": "postmasters",
+  "offset": 453212080,
+  "duration": 7075410
+ },
+ {
+  "text": "started",
+  "offset": 460405830,
+  "duration": 3655830
+ },
+ {
+  "text": "mailing",
+  "offset": 464179160,
+  "duration": 3184160
+ },
+ {
+  "text": "each",
+  "offset": 467481250,
+  "duration": 1297080
+ },
+ {
+  "text": "other",
+  "offset": 468896250,
+  "duration": 2004580
+ },
+ {
+  "text": "complaints",
+  "offset": 471018750,
+  "duration": 5424580
+ },
+ {
+  "text": "Washington",
+  "offset": 479863330,
+  "duration": 5778330
+ },
+ {
+  "text": "finally",
+  "offset": 485759580,
+  "duration": 4127500
+ },
+ {
+  "text": "told",
+  "offset": 490004580,
+  "duration": 3184160
+ },
+ {
+  "text": "postmasters",
+  "offset": 493306660,
+  "duration": 7900830
+ },
+ {
+  "text": "to",
+  "offset": 501325410,
+  "duration": 1061250
+ },
+ {
+  "text": "flag",
+  "offset": 502504580,
+  "duration": 3891660
+ },
+ {
+  "text": "shipments",
+  "offset": 506514160,
+  "duration": 4599160
+ },
+ {
+  "text": "over",
+  "offset": 511467080,
+  "duration": 1886660
+ },
+ {
+  "text": "two",
+  "offset": 513471660,
+  "duration": 2240410
+ },
+ {
+  "text": "hundred",
+  "offset": 515830410,
+  "duration": 3655830
+ },
+ {
+  "text": "pounds",
+  "offset": 519603750,
+  "duration": 4009580
+ },
+ {
+  "text": "from",
+  "offset": 523731250,
+  "duration": 1415000
+ },
+ {
+  "text": "the",
+  "offset": 525264160,
+  "duration": 589580
+ },
+ {
+  "text": "same",
+  "offset": 525971660,
+  "duration": 2947910
+ },
+ {
+  "text": "sender",
+  "offset": 529037910,
+  "duration": 4127500
+ },
+ {
+  "text": "to",
+  "offset": 533282910,
+  "duration": 1297080
+ },
+ {
+  "text": "the",
+  "offset": 534698330,
+  "duration": 825410
+ },
+ {
+  "text": "same",
+  "offset": 535641660,
+  "duration": 2947910
+ },
+ {
+  "text": "person",
+  "offset": 538707500,
+  "duration": 4599160
+ },
+ {
+  "text": "in",
+  "offset": 543424580,
+  "duration": 1532910
+ },
+ {
+  "text": "one",
+  "offset": 545075410,
+  "duration": 2004580
+ },
+ {
+  "text": "day",
+  "offset": 547198330,
+  "duration": 2358330
+ },
+ {
+  "text": "By",
+  "offset": 552976250,
+  "duration": 2004580
+ },
+ {
+  "text": "then",
+  "offset": 555099160,
+  "duration": 2240410
+ },
+ {
+  "text": "the",
+  "offset": 557575410,
+  "duration": 1061250
+ },
+ {
+  "text": "bank",
+  "offset": 558754580,
+  "duration": 2476250
+ },
+ {
+  "text": "had",
+  "offset": 561349160,
+  "duration": 1179160
+ },
+ {
+  "text": "its",
+  "offset": 562646250,
+  "duration": 1179160
+ },
+ {
+  "text": "bricks",
+  "offset": 563943330,
+  "duration": 4245410
+ },
+ {
+  "text": "And",
+  "offset": 571608330,
+  "duration": 1768750
+ },
+ {
+  "text": "the",
+  "offset": 573495410,
+  "duration": 707500
+ },
+ {
+  "text": "post",
+  "offset": 574320830,
+  "duration": 3302080
+ },
+ {
+  "text": "office",
+  "offset": 577740410,
+  "duration": 3184160
+ },
+ {
+  "text": "had",
+  "offset": 581042500,
+  "duration": 1650830
+ },
+ {
+  "text": "made",
+  "offset": 582811250,
+  "duration": 1415000
+ },
+ {
+  "text": "its",
+  "offset": 584344160,
+  "duration": 1297080
+ },
+ {
+  "text": "first",
+  "offset": 585759580,
+  "duration": 2947910
+ },
+ {
+  "text": "deposit",
+  "offset": 588825410,
+  "duration": 4952910
+ }
+]

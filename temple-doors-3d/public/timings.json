@@ -1,0 +1,2452 @@
+{
+  "title": "The Steam Trick That Opened Ancient Temple Doors",
+  "aspect": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": "en-US-BrianNeural",
+  "rate": "+15%",
+  "pitch": "-2Hz",
+  "duration": 53.1708,
+  "totalFrames": 1596,
+  "wordCount": 177,
+  "wpm": 199.7,
+  "events": {
+    "douseTime": 41.0401,
+    "slamTime": 51.6608
+  },
+  "loudness": {
+    "targetLufs": -14.0,
+    "measuredLufs": -14.0,
+    "measuredPeakDbfs": -1.9
+  },
+  "beats": [
+    {
+      "id": "B01",
+      "title": "Paradox Hook",
+      "cameraCue": "macro_push_in_altar_to_priest",
+      "start": 0.0,
+      "end": 5.2778,
+      "duration": 5.2778,
+      "segments": [
+        {
+          "id": "B01_a",
+          "text": "In ancient Alexandria, a priest lit a tiny spark.",
+          "speechStart": 0.0,
+          "speechEnd": 2.5025,
+          "pauseAfter": 0.2,
+          "measuredOnset": 0.212,
+          "firstWordBoundary": 0.1
+        },
+        {
+          "id": "B01_b",
+          "text": "And told a crowd only the gods could open these doors.",
+          "speechStart": 2.7025,
+          "speechEnd": 5.1778,
+          "pauseAfter": 0.1,
+          "measuredOnset": 0.2194,
+          "firstWordBoundary": 0.1
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "title": "The Miracle Opens",
+      "cameraCue": "pedestal_rise_portico_doors",
+      "start": 5.2778,
+      "end": 8.9104,
+      "duration": 3.6326,
+      "segments": [
+        {
+          "id": "B02_a",
+          "text": "Without a single hand touching them,",
+          "speechStart": 5.2778,
+          "speechEnd": 6.6469,
+          "pauseAfter": 0.18,
+          "measuredOnset": 0.2216,
+          "firstWordBoundary": 0.1
+        },
+        {
+          "id": "B02_b",
+          "text": "three tons of solid bronze groaned open.",
+          "speechStart": 6.8269,
+          "speechEnd": 8.7904,
+          "pauseAfter": 0.12,
+          "measuredOnset": 0.2245,
+          "firstWordBoundary": 0.1
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "title": "Crowd Awe vs Deadpan",
+      "cameraCue": "crane_pull_out_crowd_scale",
+      "start": 8.9104,
+      "end": 13.23,
+      "duration": 4.3196,
+      "segments": [
+        {
+          "id": "B03_a",
+          "text": "Citizens dropped to their knees. Meanwhile, the priest stood there,",
+          "speechStart": 8.9104,
+          "speechEnd": 12.0015,
+          "pauseAfter": 0.22,
+          "measuredOnset": 0.219,
+          "firstWordBoundary": 0.1
+        },
+        {
+          "id": "B03_b",
+          "text": "completely unbothered.",
+          "speechStart": 12.2215,
+          "speechEnd": 13.11,
+          "pauseAfter": 0.12,
+          "measuredOnset": 0.2163,
+          "firstWordBoundary": 0.1
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "title": "Hero Blueprint",
+      "cameraCue": "truck_wipe_column_hero",
+      "start": 13.23,
+      "end": 17.0775,
+      "duration": 3.8475,
+      "segments": [
+        {
+          "id": "B04_a",
+          "text": "For decades everyone bought it, until engineer Hero sketched what hid under the tiles.",
+          "speechStart": 13.23,
+          "speechEnd": 16.9775,
+          "pauseAfter": 0.1,
+          "measuredOnset": 0.2219,
+          "firstWordBoundary": 0.1
+        }
+      ]
+    },
+    {
+      "id": "B05",
+      "title": "Altar Chamber Reveal",
+      "cameraCue": "pedestal_descend_through_floor",
+      "start": 17.0775,
+      "end": 21.0363,
+      "duration": 3.9589,
+      "segments": [
+        {
+          "id": "B05_a",
+          "text": "That altar was not solid stone. It sealed directly onto a hidden bronze tank.",
+          "speechStart": 17.0775,
+          "speechEnd": 20.9363,
+          "pauseAfter": 0.1,
+          "measuredOnset": 0.2266,
+          "firstWordBoundary": 0.1
+        }
+      ]
+    },
+    {
+      "id": "B06",
+      "title": "Thermal Expansion Pipe",
+      "cameraCue": "slow_push_along_copper_pipe",
+      "start": 21.0363,
+      "end": 24.496,
+      "duration": 3.4597,
+      "segments": [
+        {
+          "id": "B06_a",
+          "text": "Altar flames heated trapped air, shoving pressure straight down a copper pipe.",
+          "speechStart": 21.0363,
+          "speechEnd": 24.396,
+          "pauseAfter": 0.1,
+          "measuredOnset": 0.2189,
+          "firstWordBoundary": 0.1
+        }
+      ]
+    },
+    {
+      "id": "B07",
+      "title": "Sealed Sphere Siphon",
+      "cameraCue": "quarter_orbit_water_sphere",
+      "start": 24.496,
+      "end": 28.5033,
+      "duration": 4.0073,
+      "segments": [
+        {
+          "id": "B07_a",
+          "text": "Inside a submerged iron sphere, expanding air forced water up a curved siphon.",
+          "speechStart": 24.496,
+          "speechEnd": 28.4033,
+          "pauseAfter": 0.1,
+          "measuredOnset": 0.2192,
+          "firstWordBoundary": 0.1
+        }
+      ]
+    },
+    {
+      "id": "B08",
+      "title": "Hanging Bucket Weight",
+      "cameraCue": "follow_pedestal_down_bucket",
+      "start": 28.5033,
+      "end": 32.02,
+      "duration": 3.5167,
+      "segments": [
+        {
+          "id": "B08_a",
+          "text": "Water poured into a giant hanging bucket, pulling downward on twin ropes.",
+          "speechStart": 28.5033,
+          "speechEnd": 31.92,
+          "pauseAfter": 0.1,
+          "measuredOnset": 0.2186,
+          "firstWordBoundary": 0.1
+        }
+      ]
+    },
+    {
+      "id": "B09",
+      "title": "Axle Hinge Crank",
+      "cameraCue": "crane_rise_spinning_axles",
+      "start": 32.02,
+      "end": 35.3847,
+      "duration": 3.3647,
+      "segments": [
+        {
+          "id": "B09_a",
+          "text": "Those ropes spun brass hinges, smoothly cranking three-ton doors open.",
+          "speechStart": 32.02,
+          "speechEnd": 35.2847,
+          "pauseAfter": 0.1,
+          "measuredOnset": 0.231,
+          "firstWordBoundary": 0.1
+        }
+      ]
+    },
+    {
+      "id": "B10",
+      "title": "Split Cutaway Summary",
+      "cameraCue": "symmetrical_wide_split_diorama",
+      "start": 35.3847,
+      "end": 38.6118,
+      "duration": 3.2271,
+      "segments": [
+        {
+          "id": "B10_a",
+          "text": "No invisible spirits. Just an ancient Roman-era steam trick.",
+          "speechStart": 35.3847,
+          "speechEnd": 38.4918,
+          "pauseAfter": 0.12,
+          "measuredOnset": 0.2164,
+          "firstWordBoundary": 0.1
+        }
+      ]
+    },
+    {
+      "id": "B11",
+      "title": "Skeptic Douses Fire",
+      "cameraCue": "fast_push_in_skeptic_altar",
+      "start": 38.6118,
+      "end": 42.1113,
+      "duration": 3.4995,
+      "segments": [
+        {
+          "id": "B11_a",
+          "text": "Except one cranky neighbor hated the smoke,",
+          "speechStart": 38.6118,
+          "speechEnd": 40.6086,
+          "pauseAfter": 0.2,
+          "measuredOnset": 0.2174,
+          "firstWordBoundary": 0.1
+        },
+        {
+          "id": "B11_b",
+          "text": "and dumped wine on the altar.",
+          "speechStart": 40.8086,
+          "speechEnd": 41.9913,
+          "pauseAfter": 0.12,
+          "measuredOnset": 0.2226,
+          "firstWordBoundary": 0.1
+        }
+      ]
+    },
+    {
+      "id": "B12",
+      "title": "Vacuum Reverse Siphon",
+      "cameraCue": "fast_dive_cool_crypt_vacuum",
+      "start": 42.1113,
+      "end": 45.2797,
+      "duration": 3.1684,
+      "segments": [
+        {
+          "id": "B12_a",
+          "text": "Cooling the tank sparked a sudden vacuum, sucking the water straight back out.",
+          "speechStart": 42.1113,
+          "speechEnd": 45.1797,
+          "pauseAfter": 0.1,
+          "measuredOnset": 0.2174,
+          "firstWordBoundary": 0.1
+        }
+      ]
+    },
+    {
+      "id": "B13",
+      "title": "Counterweight Slam Reverse",
+      "cameraCue": "whip_pedestal_up_bucket",
+      "start": 45.2797,
+      "end": 48.8036,
+      "duration": 3.5239,
+      "segments": [
+        {
+          "id": "B13_a",
+          "text": "The empty bucket rocketed upward, slamming the door hinges into reverse.",
+          "speechStart": 45.2797,
+          "speechEnd": 48.7036,
+          "pauseAfter": 0.1,
+          "measuredOnset": 0.2191,
+          "firstWordBoundary": 0.1
+        }
+      ]
+    },
+    {
+      "id": "B14",
+      "title": "Ironic Doorway Slam",
+      "cameraCue": "locked_static_doorway_hold",
+      "start": 48.8036,
+      "end": 53.1708,
+      "duration": 4.3672,
+      "segments": [
+        {
+          "id": "B14_a",
+          "text": "While the priest was still standing between them,",
+          "speechStart": 48.8036,
+          "speechEnd": 50.5196,
+          "pauseAfter": 0.24,
+          "measuredOnset": 0.22,
+          "firstWordBoundary": 0.1
+        },
+        {
+          "id": "B14_b",
+          "text": "bowing for applause.",
+          "speechStart": 50.7596,
+          "speechEnd": 51.5208,
+          "pauseAfter": 1.65,
+          "measuredOnset": 0.2195,
+          "firstWordBoundary": 0.1
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "In",
+      "start": 0.025,
+      "end": 0.2424,
+      "beatId": "B01",
+      "segmentId": "B01_a"
+    },
+    {
+      "text": "ancient",
+      "start": 0.2859,
+      "end": 0.5793,
+      "beatId": "B01",
+      "segmentId": "B01_a"
+    },
+    {
+      "text": "Alexandria",
+      "start": 0.5902,
+      "end": 1.2967,
+      "beatId": "B01",
+      "segmentId": "B01_a"
+    },
+    {
+      "text": "a",
+      "start": 1.3293,
+      "end": 1.3728,
+      "beatId": "B01",
+      "segmentId": "B01_a"
+    },
+    {
+      "text": "priest",
+      "start": 1.3837,
+      "end": 1.6772,
+      "beatId": "B01",
+      "segmentId": "B01_a"
+    },
+    {
+      "text": "lit",
+      "start": 1.688,
+      "end": 1.8185,
+      "beatId": "B01",
+      "segmentId": "B01_a"
+    },
+    {
+      "text": "a",
+      "start": 1.8293,
+      "end": 1.8728,
+      "beatId": "B01",
+      "segmentId": "B01_a"
+    },
+    {
+      "text": "tiny",
+      "start": 1.8837,
+      "end": 2.1772,
+      "beatId": "B01",
+      "segmentId": "B01_a"
+    },
+    {
+      "text": "spark.",
+      "start": 2.188,
+      "end": 2.5793,
+      "beatId": "B01",
+      "segmentId": "B01_a"
+    },
+    {
+      "text": "And",
+      "start": 2.7275,
+      "end": 2.8906,
+      "beatId": "B01",
+      "segmentId": "B01_b"
+    },
+    {
+      "text": "told",
+      "start": 2.9014,
+      "end": 3.1406,
+      "beatId": "B01",
+      "segmentId": "B01_b"
+    },
+    {
+      "text": "a",
+      "start": 3.1514,
+      "end": 3.1949,
+      "beatId": "B01",
+      "segmentId": "B01_b"
+    },
+    {
+      "text": "crowd",
+      "start": 3.2058,
+      "end": 3.6188,
+      "beatId": "B01",
+      "segmentId": "B01_b"
+    },
+    {
+      "text": "only",
+      "start": 3.6297,
+      "end": 3.8471,
+      "beatId": "B01",
+      "segmentId": "B01_b"
+    },
+    {
+      "text": "the",
+      "start": 3.8579,
+      "end": 3.934,
+      "beatId": "B01",
+      "segmentId": "B01_b"
+    },
+    {
+      "text": "gods",
+      "start": 3.9449,
+      "end": 4.2384,
+      "beatId": "B01",
+      "segmentId": "B01_b"
+    },
+    {
+      "text": "could",
+      "start": 4.2493,
+      "end": 4.4449,
+      "beatId": "B01",
+      "segmentId": "B01_b"
+    },
+    {
+      "text": "open",
+      "start": 4.4558,
+      "end": 4.6514,
+      "beatId": "B01",
+      "segmentId": "B01_b"
+    },
+    {
+      "text": "these",
+      "start": 4.6623,
+      "end": 4.8471,
+      "beatId": "B01",
+      "segmentId": "B01_b"
+    },
+    {
+      "text": "doors.",
+      "start": 4.8579,
+      "end": 5.271,
+      "beatId": "B01",
+      "segmentId": "B01_b"
+    },
+    {
+      "text": "Without",
+      "start": 5.3028,
+      "end": 5.6832,
+      "beatId": "B02",
+      "segmentId": "B02_a"
+    },
+    {
+      "text": "a",
+      "start": 5.6941,
+      "end": 5.7375,
+      "beatId": "B02",
+      "segmentId": "B02_a"
+    },
+    {
+      "text": "single",
+      "start": 5.7484,
+      "end": 6.0202,
+      "beatId": "B02",
+      "segmentId": "B02_a"
+    },
+    {
+      "text": "hand",
+      "start": 6.031,
+      "end": 6.2376,
+      "beatId": "B02",
+      "segmentId": "B02_a"
+    },
+    {
+      "text": "touching",
+      "start": 6.2484,
+      "end": 6.5093,
+      "beatId": "B02",
+      "segmentId": "B02_a"
+    },
+    {
+      "text": "them,",
+      "start": 6.5201,
+      "end": 6.6941,
+      "beatId": "B02",
+      "segmentId": "B02_a"
+    },
+    {
+      "text": "three",
+      "start": 6.8519,
+      "end": 7.1345,
+      "beatId": "B02",
+      "segmentId": "B02_b"
+    },
+    {
+      "text": "tons",
+      "start": 7.1453,
+      "end": 7.3953,
+      "beatId": "B02",
+      "segmentId": "B02_b"
+    },
+    {
+      "text": "of",
+      "start": 7.4062,
+      "end": 7.4823,
+      "beatId": "B02",
+      "segmentId": "B02_b"
+    },
+    {
+      "text": "solid",
+      "start": 7.4932,
+      "end": 7.8519,
+      "beatId": "B02",
+      "segmentId": "B02_b"
+    },
+    {
+      "text": "bronze",
+      "start": 7.8627,
+      "end": 8.1454,
+      "beatId": "B02",
+      "segmentId": "B02_b"
+    },
+    {
+      "text": "groaned",
+      "start": 8.1562,
+      "end": 8.5475,
+      "beatId": "B02",
+      "segmentId": "B02_b"
+    },
+    {
+      "text": "open.",
+      "start": 8.5584,
+      "end": 8.8627,
+      "beatId": "B02",
+      "segmentId": "B02_b"
+    },
+    {
+      "text": "Citizens",
+      "start": 8.9354,
+      "end": 9.468,
+      "beatId": "B03",
+      "segmentId": "B03_a"
+    },
+    {
+      "text": "dropped",
+      "start": 9.4789,
+      "end": 9.718,
+      "beatId": "B03",
+      "segmentId": "B03_a"
+    },
+    {
+      "text": "to",
+      "start": 9.7289,
+      "end": 9.8158,
+      "beatId": "B03",
+      "segmentId": "B03_a"
+    },
+    {
+      "text": "their",
+      "start": 9.8267,
+      "end": 9.968,
+      "beatId": "B03",
+      "segmentId": "B03_a"
+    },
+    {
+      "text": "knees",
+      "start": 9.9789,
+      "end": 10.3158,
+      "beatId": "B03",
+      "segmentId": "B03_a"
+    },
+    {
+      "text": "Meanwhile",
+      "start": 10.6245,
+      "end": 11.168,
+      "beatId": "B03",
+      "segmentId": "B03_a"
+    },
+    {
+      "text": "the",
+      "start": 11.2006,
+      "end": 11.2984,
+      "beatId": "B03",
+      "segmentId": "B03_a"
+    },
+    {
+      "text": "priest",
+      "start": 11.3093,
+      "end": 11.6028,
+      "beatId": "B03",
+      "segmentId": "B03_a"
+    },
+    {
+      "text": "stood",
+      "start": 11.6136,
+      "end": 11.8202,
+      "beatId": "B03",
+      "segmentId": "B03_a"
+    },
+    {
+      "text": "there,",
+      "start": 11.8311,
+      "end": 12.0376,
+      "beatId": "B03",
+      "segmentId": "B03_a"
+    },
+    {
+      "text": "completely",
+      "start": 12.2465,
+      "end": 12.7356,
+      "beatId": "B03",
+      "segmentId": "B03_b"
+    },
+    {
+      "text": "unbothered.",
+      "start": 12.7465,
+      "end": 13.1813,
+      "beatId": "B03",
+      "segmentId": "B03_b"
+    },
+    {
+      "text": "For",
+      "start": 13.255,
+      "end": 13.4398,
+      "beatId": "B04",
+      "segmentId": "B04_a"
+    },
+    {
+      "text": "decades",
+      "start": 13.4506,
+      "end": 13.8854,
+      "beatId": "B04",
+      "segmentId": "B04_a"
+    },
+    {
+      "text": "everyone",
+      "start": 13.8963,
+      "end": 14.2441,
+      "beatId": "B04",
+      "segmentId": "B04_a"
+    },
+    {
+      "text": "bought",
+      "start": 14.255,
+      "end": 14.4615,
+      "beatId": "B04",
+      "segmentId": "B04_a"
+    },
+    {
+      "text": "it",
+      "start": 14.4724,
+      "end": 14.5811,
+      "beatId": "B04",
+      "segmentId": "B04_a"
+    },
+    {
+      "text": "until",
+      "start": 14.6028,
+      "end": 14.8854,
+      "beatId": "B04",
+      "segmentId": "B04_a"
+    },
+    {
+      "text": "engineer",
+      "start": 14.8963,
+      "end": 15.2659,
+      "beatId": "B04",
+      "segmentId": "B04_a"
+    },
+    {
+      "text": "Hero",
+      "start": 15.2767,
+      "end": 15.6028,
+      "beatId": "B04",
+      "segmentId": "B04_a"
+    },
+    {
+      "text": "sketched",
+      "start": 15.6137,
+      "end": 15.9941,
+      "beatId": "B04",
+      "segmentId": "B04_a"
+    },
+    {
+      "text": "what",
+      "start": 16.005,
+      "end": 16.1137,
+      "beatId": "B04",
+      "segmentId": "B04_a"
+    },
+    {
+      "text": "hid",
+      "start": 16.1246,
+      "end": 16.3202,
+      "beatId": "B04",
+      "segmentId": "B04_a"
+    },
+    {
+      "text": "under",
+      "start": 16.3311,
+      "end": 16.5159,
+      "beatId": "B04",
+      "segmentId": "B04_a"
+    },
+    {
+      "text": "the",
+      "start": 16.5267,
+      "end": 16.5919,
+      "beatId": "B04",
+      "segmentId": "B04_a"
+    },
+    {
+      "text": "tiles.",
+      "start": 16.6028,
+      "end": 17.0702,
+      "beatId": "B04",
+      "segmentId": "B04_a"
+    },
+    {
+      "text": "That",
+      "start": 17.1025,
+      "end": 17.2981,
+      "beatId": "B05",
+      "segmentId": "B05_a"
+    },
+    {
+      "text": "altar",
+      "start": 17.309,
+      "end": 17.559,
+      "beatId": "B05",
+      "segmentId": "B05_a"
+    },
+    {
+      "text": "was",
+      "start": 17.5698,
+      "end": 17.7111,
+      "beatId": "B05",
+      "segmentId": "B05_a"
+    },
+    {
+      "text": "not",
+      "start": 17.722,
+      "end": 17.9068,
+      "beatId": "B05",
+      "segmentId": "B05_a"
+    },
+    {
+      "text": "solid",
+      "start": 17.9177,
+      "end": 18.2111,
+      "beatId": "B05",
+      "segmentId": "B05_a"
+    },
+    {
+      "text": "stone",
+      "start": 18.222,
+      "end": 18.5699,
+      "beatId": "B05",
+      "segmentId": "B05_a"
+    },
+    {
+      "text": "It",
+      "start": 18.8785,
+      "end": 19.0307,
+      "beatId": "B05",
+      "segmentId": "B05_a"
+    },
+    {
+      "text": "sealed",
+      "start": 19.0416,
+      "end": 19.2698,
+      "beatId": "B05",
+      "segmentId": "B05_a"
+    },
+    {
+      "text": "directly",
+      "start": 19.2807,
+      "end": 19.7155,
+      "beatId": "B05",
+      "segmentId": "B05_a"
+    },
+    {
+      "text": "onto",
+      "start": 19.7264,
+      "end": 20.0525,
+      "beatId": "B05",
+      "segmentId": "B05_a"
+    },
+    {
+      "text": "a",
+      "start": 20.0633,
+      "end": 20.1033,
+      "beatId": "B05",
+      "segmentId": "B05_a"
+    },
+    {
+      "text": "hidden",
+      "start": 20.1068,
+      "end": 20.3785,
+      "beatId": "B05",
+      "segmentId": "B05_a"
+    },
+    {
+      "text": "bronze",
+      "start": 20.3894,
+      "end": 20.7046,
+      "beatId": "B05",
+      "segmentId": "B05_a"
+    },
+    {
+      "text": "tank.",
+      "start": 20.7155,
+      "end": 21.009,
+      "beatId": "B05",
+      "segmentId": "B05_a"
+    },
+    {
+      "text": "Altar",
+      "start": 21.0613,
+      "end": 21.3765,
+      "beatId": "B06",
+      "segmentId": "B06_a"
+    },
+    {
+      "text": "flames",
+      "start": 21.3874,
+      "end": 21.7026,
+      "beatId": "B06",
+      "segmentId": "B06_a"
+    },
+    {
+      "text": "heated",
+      "start": 21.7135,
+      "end": 21.9635,
+      "beatId": "B06",
+      "segmentId": "B06_a"
+    },
+    {
+      "text": "trapped",
+      "start": 21.9744,
+      "end": 22.2896,
+      "beatId": "B06",
+      "segmentId": "B06_a"
+    },
+    {
+      "text": "air",
+      "start": 22.3005,
+      "end": 22.4961,
+      "beatId": "B06",
+      "segmentId": "B06_a"
+    },
+    {
+      "text": "shoving",
+      "start": 22.5613,
+      "end": 22.8548,
+      "beatId": "B06",
+      "segmentId": "B06_a"
+    },
+    {
+      "text": "pressure",
+      "start": 22.8657,
+      "end": 23.2352,
+      "beatId": "B06",
+      "segmentId": "B06_a"
+    },
+    {
+      "text": "straight",
+      "start": 23.2461,
+      "end": 23.5287,
+      "beatId": "B06",
+      "segmentId": "B06_a"
+    },
+    {
+      "text": "down",
+      "start": 23.5396,
+      "end": 23.7678,
+      "beatId": "B06",
+      "segmentId": "B06_a"
+    },
+    {
+      "text": "a",
+      "start": 23.7787,
+      "end": 23.8222,
+      "beatId": "B06",
+      "segmentId": "B06_a"
+    },
+    {
+      "text": "copper",
+      "start": 23.8331,
+      "end": 24.17,
+      "beatId": "B06",
+      "segmentId": "B06_a"
+    },
+    {
+      "text": "pipe.",
+      "start": 24.1809,
+      "end": 24.4744,
+      "beatId": "B06",
+      "segmentId": "B06_a"
+    },
+    {
+      "text": "Inside",
+      "start": 24.521,
+      "end": 24.9232,
+      "beatId": "B07",
+      "segmentId": "B07_a"
+    },
+    {
+      "text": "a",
+      "start": 24.9341,
+      "end": 24.9775,
+      "beatId": "B07",
+      "segmentId": "B07_a"
+    },
+    {
+      "text": "submerged",
+      "start": 24.9884,
+      "end": 25.5101,
+      "beatId": "B07",
+      "segmentId": "B07_a"
+    },
+    {
+      "text": "iron",
+      "start": 25.521,
+      "end": 25.7384,
+      "beatId": "B07",
+      "segmentId": "B07_a"
+    },
+    {
+      "text": "sphere",
+      "start": 25.7493,
+      "end": 26.1297,
+      "beatId": "B07",
+      "segmentId": "B07_a"
+    },
+    {
+      "text": "expanding",
+      "start": 26.2276,
+      "end": 26.7058,
+      "beatId": "B07",
+      "segmentId": "B07_a"
+    },
+    {
+      "text": "air",
+      "start": 26.7167,
+      "end": 26.858,
+      "beatId": "B07",
+      "segmentId": "B07_a"
+    },
+    {
+      "text": "forced",
+      "start": 26.8689,
+      "end": 27.1949,
+      "beatId": "B07",
+      "segmentId": "B07_a"
+    },
+    {
+      "text": "water",
+      "start": 27.2058,
+      "end": 27.5971,
+      "beatId": "B07",
+      "segmentId": "B07_a"
+    },
+    {
+      "text": "up",
+      "start": 27.608,
+      "end": 27.6949,
+      "beatId": "B07",
+      "segmentId": "B07_a"
+    },
+    {
+      "text": "a",
+      "start": 27.7058,
+      "end": 27.7493,
+      "beatId": "B07",
+      "segmentId": "B07_a"
+    },
+    {
+      "text": "curved",
+      "start": 27.7601,
+      "end": 28.0428,
+      "beatId": "B07",
+      "segmentId": "B07_a"
+    },
+    {
+      "text": "siphon.",
+      "start": 28.0536,
+      "end": 28.4776,
+      "beatId": "B07",
+      "segmentId": "B07_a"
+    },
+    {
+      "text": "Water",
+      "start": 28.5283,
+      "end": 28.8435,
+      "beatId": "B08",
+      "segmentId": "B08_a"
+    },
+    {
+      "text": "poured",
+      "start": 28.8544,
+      "end": 29.0826,
+      "beatId": "B08",
+      "segmentId": "B08_a"
+    },
+    {
+      "text": "into",
+      "start": 29.0935,
+      "end": 29.3326,
+      "beatId": "B08",
+      "segmentId": "B08_a"
+    },
+    {
+      "text": "a",
+      "start": 29.3435,
+      "end": 29.3978,
+      "beatId": "B08",
+      "segmentId": "B08_a"
+    },
+    {
+      "text": "giant",
+      "start": 29.4087,
+      "end": 29.7239,
+      "beatId": "B08",
+      "segmentId": "B08_a"
+    },
+    {
+      "text": "hanging",
+      "start": 29.7348,
+      "end": 30.0392,
+      "beatId": "B08",
+      "segmentId": "B08_a"
+    },
+    {
+      "text": "bucket",
+      "start": 30.05,
+      "end": 30.387,
+      "beatId": "B08",
+      "segmentId": "B08_a"
+    },
+    {
+      "text": "pulling",
+      "start": 30.4196,
+      "end": 30.6805,
+      "beatId": "B08",
+      "segmentId": "B08_a"
+    },
+    {
+      "text": "downward",
+      "start": 30.6913,
+      "end": 31.1479,
+      "beatId": "B08",
+      "segmentId": "B08_a"
+    },
+    {
+      "text": "on",
+      "start": 31.1696,
+      "end": 31.3761,
+      "beatId": "B08",
+      "segmentId": "B08_a"
+    },
+    {
+      "text": "twin",
+      "start": 31.387,
+      "end": 31.6479,
+      "beatId": "B08",
+      "segmentId": "B08_a"
+    },
+    {
+      "text": "ropes.",
+      "start": 31.6587,
+      "end": 32.0065,
+      "beatId": "B08",
+      "segmentId": "B08_a"
+    },
+    {
+      "text": "Those",
+      "start": 32.045,
+      "end": 32.3168,
+      "beatId": "B09",
+      "segmentId": "B09_a"
+    },
+    {
+      "text": "ropes",
+      "start": 32.3276,
+      "end": 32.5342,
+      "beatId": "B09",
+      "segmentId": "B09_a"
+    },
+    {
+      "text": "spun",
+      "start": 32.545,
+      "end": 32.795,
+      "beatId": "B09",
+      "segmentId": "B09_a"
+    },
+    {
+      "text": "brass",
+      "start": 32.8059,
+      "end": 33.0668,
+      "beatId": "B09",
+      "segmentId": "B09_a"
+    },
+    {
+      "text": "hinges",
+      "start": 33.0776,
+      "end": 33.4363,
+      "beatId": "B09",
+      "segmentId": "B09_a"
+    },
+    {
+      "text": "smoothly",
+      "start": 33.5233,
+      "end": 33.9037,
+      "beatId": "B09",
+      "segmentId": "B09_a"
+    },
+    {
+      "text": "cranking",
+      "start": 33.9146,
+      "end": 34.2624,
+      "beatId": "B09",
+      "segmentId": "B09_a"
+    },
+    {
+      "text": "three-ton",
+      "start": 34.2733,
+      "end": 34.7406,
+      "beatId": "B09",
+      "segmentId": "B09_a"
+    },
+    {
+      "text": "doors",
+      "start": 34.7515,
+      "end": 35.045,
+      "beatId": "B09",
+      "segmentId": "B09_a"
+    },
+    {
+      "text": "open.",
+      "start": 35.0559,
+      "end": 35.3602,
+      "beatId": "B09",
+      "segmentId": "B09_a"
+    },
+    {
+      "text": "No",
+      "start": 35.4097,
+      "end": 35.6488,
+      "beatId": "B10",
+      "segmentId": "B10_a"
+    },
+    {
+      "text": "invisible",
+      "start": 35.6597,
+      "end": 36.0401,
+      "beatId": "B10",
+      "segmentId": "B10_a"
+    },
+    {
+      "text": "spirits",
+      "start": 36.051,
+      "end": 36.5292,
+      "beatId": "B10",
+      "segmentId": "B10_a"
+    },
+    {
+      "text": "Just",
+      "start": 36.838,
+      "end": 37.0988,
+      "beatId": "B10",
+      "segmentId": "B10_a"
+    },
+    {
+      "text": "an",
+      "start": 37.1097,
+      "end": 37.2836,
+      "beatId": "B10",
+      "segmentId": "B10_a"
+    },
+    {
+      "text": "ancient",
+      "start": 37.3054,
+      "end": 37.5988,
+      "beatId": "B10",
+      "segmentId": "B10_a"
+    },
+    {
+      "text": "Roman-era",
+      "start": 37.6097,
+      "end": 38.0119,
+      "beatId": "B10",
+      "segmentId": "B10_a"
+    },
+    {
+      "text": "steam",
+      "start": 38.0227,
+      "end": 38.2619,
+      "beatId": "B10",
+      "segmentId": "B10_a"
+    },
+    {
+      "text": "trick.",
+      "start": 38.2727,
+      "end": 38.5445,
+      "beatId": "B10",
+      "segmentId": "B10_a"
+    },
+    {
+      "text": "Except",
+      "start": 38.6368,
+      "end": 39.0064,
+      "beatId": "B11",
+      "segmentId": "B11_a"
+    },
+    {
+      "text": "one",
+      "start": 39.0172,
+      "end": 39.2455,
+      "beatId": "B11",
+      "segmentId": "B11_a"
+    },
+    {
+      "text": "cranky",
+      "start": 39.2564,
+      "end": 39.626,
+      "beatId": "B11",
+      "segmentId": "B11_a"
+    },
+    {
+      "text": "neighbor",
+      "start": 39.6368,
+      "end": 39.9303,
+      "beatId": "B11",
+      "segmentId": "B11_a"
+    },
+    {
+      "text": "hated",
+      "start": 39.9412,
+      "end": 40.2129,
+      "beatId": "B11",
+      "segmentId": "B11_a"
+    },
+    {
+      "text": "the",
+      "start": 40.2238,
+      "end": 40.289,
+      "beatId": "B11",
+      "segmentId": "B11_a"
+    },
+    {
+      "text": "smoke,",
+      "start": 40.2999,
+      "end": 40.6586,
+      "beatId": "B11",
+      "segmentId": "B11_a"
+    },
+    {
+      "text": "and",
+      "start": 40.8336,
+      "end": 41.0292,
+      "beatId": "B11",
+      "segmentId": "B11_b"
+    },
+    {
+      "text": "dumped",
+      "start": 41.0401,
+      "end": 41.2684,
+      "beatId": "B11",
+      "segmentId": "B11_b"
+    },
+    {
+      "text": "wine",
+      "start": 41.2792,
+      "end": 41.5619,
+      "beatId": "B11",
+      "segmentId": "B11_b"
+    },
+    {
+      "text": "on",
+      "start": 41.5727,
+      "end": 41.6488,
+      "beatId": "B11",
+      "segmentId": "B11_b"
+    },
+    {
+      "text": "the",
+      "start": 41.6596,
+      "end": 41.7249,
+      "beatId": "B11",
+      "segmentId": "B11_b"
+    },
+    {
+      "text": "altar.",
+      "start": 41.7357,
+      "end": 42.0727,
+      "beatId": "B11",
+      "segmentId": "B11_b"
+    },
+    {
+      "text": "Cooling",
+      "start": 42.1363,
+      "end": 42.4515,
+      "beatId": "B12",
+      "segmentId": "B12_a"
+    },
+    {
+      "text": "the",
+      "start": 42.4624,
+      "end": 42.5385,
+      "beatId": "B12",
+      "segmentId": "B12_a"
+    },
+    {
+      "text": "tank",
+      "start": 42.5494,
+      "end": 42.7994,
+      "beatId": "B12",
+      "segmentId": "B12_a"
+    },
+    {
+      "text": "sparked",
+      "start": 42.8102,
+      "end": 43.0929,
+      "beatId": "B12",
+      "segmentId": "B12_a"
+    },
+    {
+      "text": "a",
+      "start": 43.1146,
+      "end": 43.158,
+      "beatId": "B12",
+      "segmentId": "B12_a"
+    },
+    {
+      "text": "sudden",
+      "start": 43.1689,
+      "end": 43.4298,
+      "beatId": "B12",
+      "segmentId": "B12_a"
+    },
+    {
+      "text": "vacuum",
+      "start": 43.4406,
+      "end": 43.8428,
+      "beatId": "B12",
+      "segmentId": "B12_a"
+    },
+    {
+      "text": "sucking",
+      "start": 43.8863,
+      "end": 44.1689,
+      "beatId": "B12",
+      "segmentId": "B12_a"
+    },
+    {
+      "text": "the",
+      "start": 44.1798,
+      "end": 44.2559,
+      "beatId": "B12",
+      "segmentId": "B12_a"
+    },
+    {
+      "text": "water",
+      "start": 44.2667,
+      "end": 44.5602,
+      "beatId": "B12",
+      "segmentId": "B12_a"
+    },
+    {
+      "text": "straight",
+      "start": 44.5711,
+      "end": 44.832,
+      "beatId": "B12",
+      "segmentId": "B12_a"
+    },
+    {
+      "text": "back",
+      "start": 44.8429,
+      "end": 45.0711,
+      "beatId": "B12",
+      "segmentId": "B12_a"
+    },
+    {
+      "text": "out.",
+      "start": 45.082,
+      "end": 45.2776,
+      "beatId": "B12",
+      "segmentId": "B12_a"
+    },
+    {
+      "text": "The",
+      "start": 45.3047,
+      "end": 45.4569,
+      "beatId": "B13",
+      "segmentId": "B13_a"
+    },
+    {
+      "text": "empty",
+      "start": 45.4677,
+      "end": 45.7286,
+      "beatId": "B13",
+      "segmentId": "B13_a"
+    },
+    {
+      "text": "bucket",
+      "start": 45.7395,
+      "end": 46.0873,
+      "beatId": "B13",
+      "segmentId": "B13_a"
+    },
+    {
+      "text": "rocketed",
+      "start": 46.0981,
+      "end": 46.5438,
+      "beatId": "B13",
+      "segmentId": "B13_a"
+    },
+    {
+      "text": "upward",
+      "start": 46.5547,
+      "end": 46.8916,
+      "beatId": "B13",
+      "segmentId": "B13_a"
+    },
+    {
+      "text": "slamming",
+      "start": 46.9243,
+      "end": 47.3047,
+      "beatId": "B13",
+      "segmentId": "B13_a"
+    },
+    {
+      "text": "the",
+      "start": 47.3156,
+      "end": 47.4134,
+      "beatId": "B13",
+      "segmentId": "B13_a"
+    },
+    {
+      "text": "door",
+      "start": 47.4243,
+      "end": 47.6525,
+      "beatId": "B13",
+      "segmentId": "B13_a"
+    },
+    {
+      "text": "hinges",
+      "start": 47.6634,
+      "end": 48.0547,
+      "beatId": "B13",
+      "segmentId": "B13_a"
+    },
+    {
+      "text": "into",
+      "start": 48.0656,
+      "end": 48.2938,
+      "beatId": "B13",
+      "segmentId": "B13_a"
+    },
+    {
+      "text": "reverse.",
+      "start": 48.3047,
+      "end": 48.7829,
+      "beatId": "B13",
+      "segmentId": "B13_a"
+    },
+    {
+      "text": "While",
+      "start": 48.8286,
+      "end": 49.0134,
+      "beatId": "B14",
+      "segmentId": "B14_a"
+    },
+    {
+      "text": "the",
+      "start": 49.0243,
+      "end": 49.0895,
+      "beatId": "B14",
+      "segmentId": "B14_a"
+    },
+    {
+      "text": "priest",
+      "start": 49.1004,
+      "end": 49.3938,
+      "beatId": "B14",
+      "segmentId": "B14_a"
+    },
+    {
+      "text": "was",
+      "start": 49.4047,
+      "end": 49.5134,
+      "beatId": "B14",
+      "segmentId": "B14_a"
+    },
+    {
+      "text": "still",
+      "start": 49.5243,
+      "end": 49.7308,
+      "beatId": "B14",
+      "segmentId": "B14_a"
+    },
+    {
+      "text": "standing",
+      "start": 49.7416,
+      "end": 50.0786,
+      "beatId": "B14",
+      "segmentId": "B14_a"
+    },
+    {
+      "text": "between",
+      "start": 50.0895,
+      "end": 50.3612,
+      "beatId": "B14",
+      "segmentId": "B14_a"
+    },
+    {
+      "text": "them,",
+      "start": 50.3721,
+      "end": 50.5677,
+      "beatId": "B14",
+      "segmentId": "B14_a"
+    },
+    {
+      "text": "bowing",
+      "start": 50.7846,
+      "end": 51.0128,
+      "beatId": "B14",
+      "segmentId": "B14_b"
+    },
+    {
+      "text": "for",
+      "start": 51.0237,
+      "end": 51.1215,
+      "beatId": "B14",
+      "segmentId": "B14_b"
+    },
+    {
+      "text": "applause.",
+      "start": 51.1324,
+      "end": 51.6106,
+      "beatId": "B14",
+      "segmentId": "B14_b"
+    }
+  ],
+  "captions": [
+    {
+      "text": "In ancient",
+      "start": 0.025,
+      "end": 0.5752,
+      "beatId": "B01",
+      "wordIndices": [
+        0,
+        1
+      ]
+    },
+    {
+      "text": "Alexandria a",
+      "start": 0.5902,
+      "end": 1.3687,
+      "beatId": "B01",
+      "wordIndices": [
+        2,
+        3
+      ]
+    },
+    {
+      "text": "priest lit",
+      "start": 1.3837,
+      "end": 1.8143,
+      "beatId": "B01",
+      "wordIndices": [
+        4,
+        5
+      ]
+    },
+    {
+      "text": "a tiny spark.",
+      "start": 1.8293,
+      "end": 2.5793,
+      "beatId": "B01",
+      "wordIndices": [
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "text": "And told a",
+      "start": 2.7275,
+      "end": 3.1908,
+      "beatId": "B01",
+      "wordIndices": [
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "text": "crowd only",
+      "start": 3.2058,
+      "end": 3.8429,
+      "beatId": "B01",
+      "wordIndices": [
+        12,
+        13
+      ]
+    },
+    {
+      "text": "the gods could",
+      "start": 3.8579,
+      "end": 4.4408,
+      "beatId": "B01",
+      "wordIndices": [
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "text": "open these",
+      "start": 4.4558,
+      "end": 4.8429,
+      "beatId": "B01",
+      "wordIndices": [
+        17,
+        18
+      ]
+    },
+    {
+      "text": "doors.",
+      "start": 4.8579,
+      "end": 5.271,
+      "beatId": "B01",
+      "wordIndices": [
+        19
+      ]
+    },
+    {
+      "text": "Without a",
+      "start": 5.3028,
+      "end": 5.7334,
+      "beatId": "B02",
+      "wordIndices": [
+        20,
+        21
+      ]
+    },
+    {
+      "text": "single hand",
+      "start": 5.7484,
+      "end": 6.2334,
+      "beatId": "B02",
+      "wordIndices": [
+        22,
+        23
+      ]
+    },
+    {
+      "text": "touching them,",
+      "start": 6.2484,
+      "end": 6.6941,
+      "beatId": "B02",
+      "wordIndices": [
+        24,
+        25
+      ]
+    },
+    {
+      "text": "three tons",
+      "start": 6.8519,
+      "end": 7.3912,
+      "beatId": "B02",
+      "wordIndices": [
+        26,
+        27
+      ]
+    },
+    {
+      "text": "of solid bronze",
+      "start": 7.4062,
+      "end": 8.1412,
+      "beatId": "B02",
+      "wordIndices": [
+        28,
+        29,
+        30
+      ]
+    },
+    {
+      "text": "groaned open.",
+      "start": 8.1562,
+      "end": 8.8627,
+      "beatId": "B02",
+      "wordIndices": [
+        31,
+        32
+      ]
+    },
+    {
+      "text": "Citizens dropped",
+      "start": 8.9354,
+      "end": 9.7139,
+      "beatId": "B03",
+      "wordIndices": [
+        33,
+        34
+      ]
+    },
+    {
+      "text": "to their knees",
+      "start": 9.7289,
+      "end": 10.3158,
+      "beatId": "B03",
+      "wordIndices": [
+        35,
+        36,
+        37
+      ]
+    },
+    {
+      "text": "Meanwhile the",
+      "start": 10.6245,
+      "end": 11.2943,
+      "beatId": "B03",
+      "wordIndices": [
+        38,
+        39
+      ]
+    },
+    {
+      "text": "priest stood",
+      "start": 11.3093,
+      "end": 11.8161,
+      "beatId": "B03",
+      "wordIndices": [
+        40,
+        41
+      ]
+    },
+    {
+      "text": "there,",
+      "start": 11.8311,
+      "end": 12.0376,
+      "beatId": "B03",
+      "wordIndices": [
+        42
+      ]
+    },
+    {
+      "text": "completely",
+      "start": 12.2465,
+      "end": 12.7315,
+      "beatId": "B03",
+      "wordIndices": [
+        43
+      ]
+    },
+    {
+      "text": "unbothered.",
+      "start": 12.7465,
+      "end": 13.1813,
+      "beatId": "B03",
+      "wordIndices": [
+        44
+      ]
+    },
+    {
+      "text": "For decades",
+      "start": 13.255,
+      "end": 13.8813,
+      "beatId": "B04",
+      "wordIndices": [
+        45,
+        46
+      ]
+    },
+    {
+      "text": "everyone bought",
+      "start": 13.8963,
+      "end": 14.4574,
+      "beatId": "B04",
+      "wordIndices": [
+        47,
+        48
+      ]
+    },
+    {
+      "text": "it until",
+      "start": 14.4724,
+      "end": 14.8813,
+      "beatId": "B04",
+      "wordIndices": [
+        49,
+        50
+      ]
+    },
+    {
+      "text": "engineer Hero",
+      "start": 14.8963,
+      "end": 15.5987,
+      "beatId": "B04",
+      "wordIndices": [
+        51,
+        52
+      ]
+    },
+    {
+      "text": "sketched what",
+      "start": 15.6137,
+      "end": 16.1096,
+      "beatId": "B04",
+      "wordIndices": [
+        53,
+        54
+      ]
+    },
+    {
+      "text": "hid under",
+      "start": 16.1246,
+      "end": 16.5117,
+      "beatId": "B04",
+      "wordIndices": [
+        55,
+        56
+      ]
+    },
+    {
+      "text": "the tiles.",
+      "start": 16.5267,
+      "end": 17.0702,
+      "beatId": "B04",
+      "wordIndices": [
+        57,
+        58
+      ]
+    },
+    {
+      "text": "That altar",
+      "start": 17.1025,
+      "end": 17.5548,
+      "beatId": "B05",
+      "wordIndices": [
+        59,
+        60
+      ]
+    },
+    {
+      "text": "was not solid",
+      "start": 17.5698,
+      "end": 18.207,
+      "beatId": "B05",
+      "wordIndices": [
+        61,
+        62,
+        63
+      ]
+    },
+    {
+      "text": "stone",
+      "start": 18.222,
+      "end": 18.5699,
+      "beatId": "B05",
+      "wordIndices": [
+        64
+      ]
+    },
+    {
+      "text": "It sealed",
+      "start": 18.8785,
+      "end": 19.2657,
+      "beatId": "B05",
+      "wordIndices": [
+        65,
+        66
+      ]
+    },
+    {
+      "text": "directly onto a",
+      "start": 19.2807,
+      "end": 20.0918,
+      "beatId": "B05",
+      "wordIndices": [
+        67,
+        68,
+        69
+      ]
+    },
+    {
+      "text": "hidden bronze",
+      "start": 20.1068,
+      "end": 20.7005,
+      "beatId": "B05",
+      "wordIndices": [
+        70,
+        71
+      ]
+    },
+    {
+      "text": "tank.",
+      "start": 20.7155,
+      "end": 21.009,
+      "beatId": "B05",
+      "wordIndices": [
+        72
+      ]
+    },
+    {
+      "text": "Altar flames",
+      "start": 21.0613,
+      "end": 21.6985,
+      "beatId": "B06",
+      "wordIndices": [
+        73,
+        74
+      ]
+    },
+    {
+      "text": "heated trapped",
+      "start": 21.7135,
+      "end": 22.2855,
+      "beatId": "B06",
+      "wordIndices": [
+        75,
+        76
+      ]
+    },
+    {
+      "text": "air shoving",
+      "start": 22.3005,
+      "end": 22.8507,
+      "beatId": "B06",
+      "wordIndices": [
+        77,
+        78
+      ]
+    },
+    {
+      "text": "pressure",
+      "start": 22.8657,
+      "end": 23.2311,
+      "beatId": "B06",
+      "wordIndices": [
+        79
+      ]
+    },
+    {
+      "text": "straight down",
+      "start": 23.2461,
+      "end": 23.7637,
+      "beatId": "B06",
+      "wordIndices": [
+        80,
+        81
+      ]
+    },
+    {
+      "text": "a copper pipe.",
+      "start": 23.7787,
+      "end": 24.4744,
+      "beatId": "B06",
+      "wordIndices": [
+        82,
+        83,
+        84
+      ]
+    },
+    {
+      "text": "Inside a",
+      "start": 24.521,
+      "end": 24.9734,
+      "beatId": "B07",
+      "wordIndices": [
+        85,
+        86
+      ]
+    },
+    {
+      "text": "submerged iron",
+      "start": 24.9884,
+      "end": 25.7343,
+      "beatId": "B07",
+      "wordIndices": [
+        87,
+        88
+      ]
+    },
+    {
+      "text": "sphere expanding",
+      "start": 25.7493,
+      "end": 26.7017,
+      "beatId": "B07",
+      "wordIndices": [
+        89,
+        90
+      ]
+    },
+    {
+      "text": "air forced",
+      "start": 26.7167,
+      "end": 27.1908,
+      "beatId": "B07",
+      "wordIndices": [
+        91,
+        92
+      ]
+    },
+    {
+      "text": "water up a",
+      "start": 27.2058,
+      "end": 27.7451,
+      "beatId": "B07",
+      "wordIndices": [
+        93,
+        94,
+        95
+      ]
+    },
+    {
+      "text": "curved siphon.",
+      "start": 27.7601,
+      "end": 28.4776,
+      "beatId": "B07",
+      "wordIndices": [
+        96,
+        97
+      ]
+    },
+    {
+      "text": "Water poured",
+      "start": 28.5283,
+      "end": 29.0785,
+      "beatId": "B08",
+      "wordIndices": [
+        98,
+        99
+      ]
+    },
+    {
+      "text": "into a giant",
+      "start": 29.0935,
+      "end": 29.7198,
+      "beatId": "B08",
+      "wordIndices": [
+        100,
+        101,
+        102
+      ]
+    },
+    {
+      "text": "hanging bucket",
+      "start": 29.7348,
+      "end": 30.4046,
+      "beatId": "B08",
+      "wordIndices": [
+        103,
+        104
+      ]
+    },
+    {
+      "text": "pulling downward",
+      "start": 30.4196,
+      "end": 31.1546,
+      "beatId": "B08",
+      "wordIndices": [
+        105,
+        106
+      ]
+    },
+    {
+      "text": "on twin ropes.",
+      "start": 31.1696,
+      "end": 32.0065,
+      "beatId": "B08",
+      "wordIndices": [
+        107,
+        108,
+        109
+      ]
+    },
+    {
+      "text": "Those ropes",
+      "start": 32.045,
+      "end": 32.53,
+      "beatId": "B09",
+      "wordIndices": [
+        110,
+        111
+      ]
+    },
+    {
+      "text": "spun brass",
+      "start": 32.545,
+      "end": 33.0626,
+      "beatId": "B09",
+      "wordIndices": [
+        112,
+        113
+      ]
+    },
+    {
+      "text": "hinges smoothly",
+      "start": 33.0776,
+      "end": 33.8996,
+      "beatId": "B09",
+      "wordIndices": [
+        114,
+        115
+      ]
+    },
+    {
+      "text": "cranking",
+      "start": 33.9146,
+      "end": 34.2583,
+      "beatId": "B09",
+      "wordIndices": [
+        116
+      ]
+    },
+    {
+      "text": "three-ton doors",
+      "start": 34.2733,
+      "end": 35.0409,
+      "beatId": "B09",
+      "wordIndices": [
+        117,
+        118
+      ]
+    },
+    {
+      "text": "open.",
+      "start": 35.0559,
+      "end": 35.3602,
+      "beatId": "B09",
+      "wordIndices": [
+        119
+      ]
+    },
+    {
+      "text": "No invisible",
+      "start": 35.4097,
+      "end": 36.036,
+      "beatId": "B10",
+      "wordIndices": [
+        120,
+        121
+      ]
+    },
+    {
+      "text": "spirits",
+      "start": 36.051,
+      "end": 36.5292,
+      "beatId": "B10",
+      "wordIndices": [
+        122
+      ]
+    },
+    {
+      "text": "Just an ancient",
+      "start": 36.838,
+      "end": 37.5947,
+      "beatId": "B10",
+      "wordIndices": [
+        123,
+        124,
+        125
+      ]
+    },
+    {
+      "text": "Roman-era steam",
+      "start": 37.6097,
+      "end": 38.2577,
+      "beatId": "B10",
+      "wordIndices": [
+        126,
+        127
+      ]
+    },
+    {
+      "text": "trick.",
+      "start": 38.2727,
+      "end": 38.5445,
+      "beatId": "B10",
+      "wordIndices": [
+        128
+      ]
+    },
+    {
+      "text": "Except one",
+      "start": 38.6368,
+      "end": 39.2414,
+      "beatId": "B11",
+      "wordIndices": [
+        129,
+        130
+      ]
+    },
+    {
+      "text": "cranky neighbor",
+      "start": 39.2564,
+      "end": 39.9262,
+      "beatId": "B11",
+      "wordIndices": [
+        131,
+        132
+      ]
+    },
+    {
+      "text": "hated the",
+      "start": 39.9412,
+      "end": 40.2849,
+      "beatId": "B11",
+      "wordIndices": [
+        133,
+        134
+      ]
+    },
+    {
+      "text": "smoke,",
+      "start": 40.2999,
+      "end": 40.6586,
+      "beatId": "B11",
+      "wordIndices": [
+        135
+      ]
+    },
+    {
+      "text": "and dumped wine",
+      "start": 40.8336,
+      "end": 41.5577,
+      "beatId": "B11",
+      "wordIndices": [
+        136,
+        137,
+        138
+      ]
+    },
+    {
+      "text": "on the altar.",
+      "start": 41.5727,
+      "end": 42.0727,
+      "beatId": "B11",
+      "wordIndices": [
+        139,
+        140,
+        141
+      ]
+    },
+    {
+      "text": "Cooling the",
+      "start": 42.1363,
+      "end": 42.5344,
+      "beatId": "B12",
+      "wordIndices": [
+        142,
+        143
+      ]
+    },
+    {
+      "text": "tank sparked",
+      "start": 42.5494,
+      "end": 43.0996,
+      "beatId": "B12",
+      "wordIndices": [
+        144,
+        145
+      ]
+    },
+    {
+      "text": "a sudden vacuum",
+      "start": 43.1146,
+      "end": 43.8713,
+      "beatId": "B12",
+      "wordIndices": [
+        146,
+        147,
+        148
+      ]
+    },
+    {
+      "text": "sucking the",
+      "start": 43.8863,
+      "end": 44.2517,
+      "beatId": "B12",
+      "wordIndices": [
+        149,
+        150
+      ]
+    },
+    {
+      "text": "water straight",
+      "start": 44.2667,
+      "end": 44.8279,
+      "beatId": "B12",
+      "wordIndices": [
+        151,
+        152
+      ]
+    },
+    {
+      "text": "back out.",
+      "start": 44.8429,
+      "end": 45.2776,
+      "beatId": "B12",
+      "wordIndices": [
+        153,
+        154
+      ]
+    },
+    {
+      "text": "The empty",
+      "start": 45.3047,
+      "end": 45.7245,
+      "beatId": "B13",
+      "wordIndices": [
+        155,
+        156
+      ]
+    },
+    {
+      "text": "bucket rocketed",
+      "start": 45.7395,
+      "end": 46.5397,
+      "beatId": "B13",
+      "wordIndices": [
+        157,
+        158
+      ]
+    },
+    {
+      "text": "upward slamming",
+      "start": 46.5547,
+      "end": 47.3006,
+      "beatId": "B13",
+      "wordIndices": [
+        159,
+        160
+      ]
+    },
+    {
+      "text": "the door hinges",
+      "start": 47.3156,
+      "end": 48.0506,
+      "beatId": "B13",
+      "wordIndices": [
+        161,
+        162,
+        163
+      ]
+    },
+    {
+      "text": "into reverse.",
+      "start": 48.0656,
+      "end": 48.7829,
+      "beatId": "B13",
+      "wordIndices": [
+        164,
+        165
+      ]
+    },
+    {
+      "text": "While the",
+      "start": 48.8286,
+      "end": 49.0854,
+      "beatId": "B14",
+      "wordIndices": [
+        166,
+        167
+      ]
+    },
+    {
+      "text": "priest was",
+      "start": 49.1004,
+      "end": 49.5093,
+      "beatId": "B14",
+      "wordIndices": [
+        168,
+        169
+      ]
+    },
+    {
+      "text": "still standing",
+      "start": 49.5243,
+      "end": 50.0745,
+      "beatId": "B14",
+      "wordIndices": [
+        170,
+        171
+      ]
+    },
+    {
+      "text": "between them,",
+      "start": 50.0895,
+      "end": 50.5677,
+      "beatId": "B14",
+      "wordIndices": [
+        172,
+        173
+      ]
+    },
+    {
+      "text": "bowing for",
+      "start": 50.7846,
+      "end": 51.1174,
+      "beatId": "B14",
+      "wordIndices": [
+        174,
+        175
+      ]
+    },
+    {
+      "text": "applause.",
+      "start": 51.1324,
+      "end": 51.6106,
+      "beatId": "B14",
+      "wordIndices": [
+        176
+      ]
+    }
+  ]
+}

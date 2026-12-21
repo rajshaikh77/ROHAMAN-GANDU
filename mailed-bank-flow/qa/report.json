@@ -1,0 +1,22 @@
+{
+  "build": "525ba3153e0132e5b8238ec17cae09405f49a7698bb9fb0722db02408e1d35b3",
+  "size": [
+    1080,
+    1920
+  ],
+  "beats": 20,
+  "snapshots": 62,
+  "extra": 299,
+  "locations": 6,
+  "keys": 145,
+  "reverseTests": 20,
+  "maxChannelDelta": 0,
+  "identicalPoses": true,
+  "mismatches": [],
+  "captionsTested": 191,
+  "captionFailures": [],
+  "errors": [],
+  "warnings": [],
+  "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 (0x00002D05) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "elapsed": 29.98
+}

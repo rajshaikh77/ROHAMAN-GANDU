@@ -1,0 +1,127 @@
+[
+  {
+    "text": "And",
+    "start": 0.1,
+    "end": 0.295666
+  },
+  {
+    "text": "while",
+    "start": 0.306541,
+    "end": 0.513082
+  },
+  {
+    "text": "our",
+    "start": 0.523916,
+    "end": 0.599999
+  },
+  {
+    "text": "guy",
+    "start": 0.610875,
+    "end": 0.752166
+  },
+  {
+    "text": "was",
+    "start": 0.763041,
+    "end": 0.882624
+  },
+  {
+    "text": "busy",
+    "start": 0.893458,
+    "end": 1.165208
+  },
+  {
+    "text": "drinking",
+    "start": 1.176083,
+    "end": 1.491291
+  },
+  {
+    "text": "coffee",
+    "start": 1.502166,
+    "end": 1.904332
+  },
+  {
+    "text": "his",
+    "start": 1.958708,
+    "end": 2.078291
+  },
+  {
+    "text": "entire",
+    "start": 2.089125,
+    "end": 2.6
+  },
+  {
+    "text": "office",
+    "start": 2.610875,
+    "end": 2.926083
+  },
+  {
+    "text": "rolled",
+    "start": 2.936958,
+    "end": 3.186958
+  },
+  {
+    "text": "fifty",
+    "start": 3.197833,
+    "end": 3.578249
+  },
+  {
+    "text": "two",
+    "start": 3.589125,
+    "end": 3.8065
+  },
+  {
+    "text": "feet",
+    "start": 3.817375,
+    "end": 4.023916
+  },
+  {
+    "text": "south",
+    "start": 4.034791,
+    "end": 4.436957
+  },
+  {
+    "text": "turned",
+    "start": 4.545666,
+    "end": 4.817416
+  },
+  {
+    "text": "ninety",
+    "start": 4.82825,
+    "end": 5.067375
+  },
+  {
+    "text": "degrees",
+    "start": 5.07825,
+    "end": 5.567375
+  },
+  {
+    "text": "then",
+    "start": 5.632625,
+    "end": 5.806541
+  },
+  {
+    "text": "slid",
+    "start": 5.817375,
+    "end": 6.045625
+  },
+  {
+    "text": "another",
+    "start": 6.056541,
+    "end": 6.349999
+  },
+  {
+    "text": "hundred",
+    "start": 6.360875,
+    "end": 6.686958
+  },
+  {
+    "text": "feet",
+    "start": 6.697833,
+    "end": 6.947833
+  },
+  {
+    "text": "west",
+    "start": 6.958708,
+    "end": 7.306541
+  }
+]

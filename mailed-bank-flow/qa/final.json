@@ -1,0 +1,25 @@
+{
+  "file": "output\\The_Mailed_Bank_Flow.mp4",
+  "bytes": 212062855,
+  "sha256": "b95a3ecd3e96eff2737d0e38a671ce630dc3e516910bf0b75ca7a3dcbb5dc0c4",
+  "video": "h264",
+  "fps": "30/1",
+  "dimensions": [
+    1080,
+    1920
+  ],
+  "audio": "aac",
+  "audioHz": "48000",
+  "audioChannels": 2,
+  "videoSeconds": "61.233333",
+  "audioSeconds": "61.233333",
+  "LUFS": "-14.05",
+  "dBTP": "-1.56",
+  "faststart": true,
+  "identicalAudio": true,
+  "frames": 1837,
+  "cadence": "CFR",
+  "referenceFrames": 62,
+  "maxCaptionBandRGBError": 4.196686267852783,
+  "consecutiveDuplicates": 0
+}

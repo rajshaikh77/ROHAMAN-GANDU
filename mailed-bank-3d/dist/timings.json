@@ -1,0 +1,2504 @@
+{
+  "captions": [
+    {
+      "text": "This",
+      "start": 0.05461,
+      "end": 0.2786,
+      "beat": 1
+    },
+    {
+      "text": "man",
+      "start": 0.29039,
+      "end": 0.52617,
+      "beat": 1
+    },
+    {
+      "text": "needed",
+      "start": 0.538,
+      "end": 0.77378,
+      "beat": 1
+    },
+    {
+      "text": "to",
+      "start": 0.78557,
+      "end": 0.87988,
+      "beat": 1
+    },
+    {
+      "text": "build",
+      "start": 0.89166,
+      "end": 1.11565,
+      "beat": 1
+    },
+    {
+      "text": "a",
+      "start": 1.12748,
+      "end": 1.17464,
+      "beat": 1
+    },
+    {
+      "text": "bank.",
+      "start": 1.18643,
+      "end": 1.49294,
+      "beat": 1
+    },
+    {
+      "text": "So",
+      "start": 1.83202,
+      "end": 2.09138,
+      "beat": 1
+    },
+    {
+      "text": "he",
+      "start": 2.10317,
+      "end": 2.20927,
+      "beat": 1
+    },
+    {
+      "text": "bought",
+      "start": 2.2211,
+      "end": 2.4333,
+      "beat": 1
+    },
+    {
+      "text": "stamps.",
+      "start": 2.44508,
+      "end": 2.94026,
+      "beat": 1
+    },
+    {
+      "text": "In",
+      "start": 3.28214,
+      "end": 3.45897,
+      "beat": 2
+    },
+    {
+      "text": "nineteen",
+      "start": 3.4708,
+      "end": 3.83629,
+      "beat": 2
+    },
+    {
+      "text": "sixteen,",
+      "start": 3.84804,
+      "end": 4.43753,
+      "beat": 2
+    },
+    {
+      "text": "Vernal,",
+      "start": 4.53184,
+      "end": 4.81184,
+      "beat": 2
+    },
+    {
+      "text": "Utah,",
+      "start": 4.8818399999999995,
+      "end": 5.46324,
+      "beat": 2
+    },
+    {
+      "text": "had",
+      "start": 5.5104,
+      "end": 5.65186,
+      "beat": 2
+    },
+    {
+      "text": "a",
+      "start": 5.66365,
+      "end": 5.71081,
+      "beat": 2
+    },
+    {
+      "text": "slight",
+      "start": 5.72259,
+      "end": 6.04093,
+      "beat": 2
+    },
+    {
+      "text": "delivery",
+      "start": 6.05272,
+      "end": 6.41822,
+      "beat": 2
+    },
+    {
+      "text": "problem.",
+      "start": 6.42997,
+      "end": 6.84262,
+      "beat": 2
+    },
+    {
+      "text": "The",
+      "start": 7.1845,
+      "end": 7.34954,
+      "beat": 3
+    },
+    {
+      "text": "railroad",
+      "start": 7.36137,
+      "end": 7.78581,
+      "beat": 3
+    },
+    {
+      "text": "stopped",
+      "start": 7.79756,
+      "end": 8.12769,
+      "beat": 3
+    },
+    {
+      "text": "well",
+      "start": 8.13948,
+      "end": 8.3281,
+      "beat": 3
+    },
+    {
+      "text": "short",
+      "start": 8.33989,
+      "end": 8.59924,
+      "beat": 3
+    },
+    {
+      "text": "of",
+      "start": 8.61107,
+      "end": 8.68181,
+      "beat": 3
+    },
+    {
+      "text": "town.",
+      "start": 8.69359,
+      "end": 9.05909,
+      "beat": 3
+    },
+    {
+      "text": "And",
+      "start": 9.40097,
+      "end": 9.56601,
+      "beat": 4
+    },
+    {
+      "text": "the",
+      "start": 9.5778,
+      "end": 9.66032,
+      "beat": 4
+    },
+    {
+      "text": "banker",
+      "start": 9.67211,
+      "end": 10.03761,
+      "beat": 4
+    },
+    {
+      "text": "wanted",
+      "start": 10.0494,
+      "end": 10.28517,
+      "beat": 4
+    },
+    {
+      "text": "fifteen",
+      "start": 10.29696,
+      "end": 10.7214,
+      "beat": 4
+    },
+    {
+      "text": "thousand",
+      "start": 10.73319,
+      "end": 11.14584,
+      "beat": 4
+    },
+    {
+      "text": "red",
+      "start": 11.15763,
+      "end": 11.38162,
+      "beat": 4
+    },
+    {
+      "text": "bricks",
+      "start": 11.39341,
+      "end": 11.67634,
+      "beat": 4
+    },
+    {
+      "text": "for",
+      "start": 11.68817,
+      "end": 11.79427,
+      "beat": 4
+    },
+    {
+      "text": "the",
+      "start": 11.80606,
+      "end": 11.87679,
+      "beat": 4
+    },
+    {
+      "text": "front",
+      "start": 11.88858,
+      "end": 12.13615,
+      "beat": 4
+    },
+    {
+      "text": "of",
+      "start": 12.14794,
+      "end": 12.19509,
+      "beat": 4
+    },
+    {
+      "text": "his",
+      "start": 12.20692,
+      "end": 12.32481,
+      "beat": 4
+    },
+    {
+      "text": "bank.",
+      "start": 12.3366,
+      "end": 12.63132,
+      "beat": 4
+    },
+    {
+      "text": "Hauling",
+      "start": 12.97324,
+      "end": 13.33873,
+      "beat": 5
+    },
+    {
+      "text": "them",
+      "start": 13.35048,
+      "end": 13.46837,
+      "beat": 5
+    },
+    {
+      "text": "by",
+      "start": 13.4802,
+      "end": 13.59809,
+      "beat": 5
+    },
+    {
+      "text": "wagon",
+      "start": 13.60988,
+      "end": 14.04611,
+      "beat": 5
+    },
+    {
+      "text": "would",
+      "start": 14.0579,
+      "end": 14.17579,
+      "beat": 5
+    },
+    {
+      "text": "cost",
+      "start": 14.18757,
+      "end": 14.50591,
+      "beat": 5
+    },
+    {
+      "text": "four",
+      "start": 14.51766,
+      "end": 14.76523,
+      "beat": 5
+    },
+    {
+      "text": "times",
+      "start": 14.77706,
+      "end": 15.0954,
+      "beat": 5
+    },
+    {
+      "text": "what",
+      "start": 15.10715,
+      "end": 15.22503,
+      "beat": 5
+    },
+    {
+      "text": "the",
+      "start": 15.23682,
+      "end": 15.30756,
+      "beat": 5
+    },
+    {
+      "text": "bricks",
+      "start": 15.31939,
+      "end": 15.54337,
+      "beat": 5
+    },
+    {
+      "text": "cost.",
+      "start": 15.55516,
+      "end": 15.9796,
+      "beat": 5
+    },
+    {
+      "text": "Then",
+      "start": 16.32148,
+      "end": 16.55726,
+      "beat": 6
+    },
+    {
+      "text": "he",
+      "start": 16.56909,
+      "end": 16.72234,
+      "beat": 6
+    },
+    {
+      "text": "remembered",
+      "start": 16.73413,
+      "end": 17.135,
+      "beat": 6
+    },
+    {
+      "text": "who",
+      "start": 17.14674,
+      "end": 17.31179,
+      "beat": 6
+    },
+    {
+      "text": "already",
+      "start": 17.32362,
+      "end": 17.71269,
+      "beat": 6
+    },
+    {
+      "text": "made",
+      "start": 17.72444,
+      "end": 17.91306,
+      "beat": 6
+    },
+    {
+      "text": "the",
+      "start": 17.92489,
+      "end": 17.99562,
+      "beat": 6
+    },
+    {
+      "text": "trip.",
+      "start": 18.00741,
+      "end": 18.31392,
+      "beat": 6
+    },
+    {
+      "text": "The",
+      "start": 18.65584,
+      "end": 18.79731,
+      "beat": 7
+    },
+    {
+      "text": "United",
+      "start": 18.8091,
+      "end": 19.18638,
+      "beat": 7
+    },
+    {
+      "text": "States",
+      "start": 19.19817,
+      "end": 19.5283,
+      "beat": 7
+    },
+    {
+      "text": "Post",
+      "start": 19.54005,
+      "end": 19.85839,
+      "beat": 7
+    },
+    {
+      "text": "Office.",
+      "start": 19.87018,
+      "end": 20.32998,
+      "beat": 7
+    },
+    {
+      "text": "And",
+      "start": 20.67186,
+      "end": 20.87227,
+      "beat": 7
+    },
+    {
+      "text": "postage",
+      "start": 20.88406,
+      "end": 21.29671,
+      "beat": 7
+    },
+    {
+      "text": "was",
+      "start": 21.3085,
+      "end": 21.43818,
+      "beat": 7
+    },
+    {
+      "text": "cheap.",
+      "start": 21.44997,
+      "end": 21.7801,
+      "beat": 7
+    },
+    {
+      "text": "There",
+      "start": 22.12197,
+      "end": 22.29881,
+      "beat": 8
+    },
+    {
+      "text": "was",
+      "start": 22.31064,
+      "end": 22.42852,
+      "beat": 8
+    },
+    {
+      "text": "just",
+      "start": 22.44031,
+      "end": 22.62893,
+      "beat": 8
+    },
+    {
+      "text": "one",
+      "start": 22.64072,
+      "end": 22.86471,
+      "beat": 8
+    },
+    {
+      "text": "tiny",
+      "start": 22.87654,
+      "end": 23.21846,
+      "beat": 8
+    },
+    {
+      "text": "detail",
+      "start": 23.23021,
+      "end": 23.71359,
+      "beat": 8
+    },
+    {
+      "text": "in",
+      "start": 23.72538,
+      "end": 23.83148,
+      "beat": 8
+    },
+    {
+      "text": "the",
+      "start": 23.84327,
+      "end": 23.914,
+      "beat": 8
+    },
+    {
+      "text": "rules.",
+      "start": 23.92579,
+      "end": 24.36202,
+      "beat": 8
+    },
+    {
+      "text": "A",
+      "start": 24.70394,
+      "end": 24.85719,
+      "beat": 9
+    },
+    {
+      "text": "package",
+      "start": 24.86898,
+      "end": 25.23448,
+      "beat": 9
+    },
+    {
+      "text": "could",
+      "start": 25.24623,
+      "end": 25.38769,
+      "beat": 9
+    },
+    {
+      "text": "weigh",
+      "start": 25.39952,
+      "end": 25.54099,
+      "beat": 9
+    },
+    {
+      "text": "up",
+      "start": 25.55278,
+      "end": 25.65888,
+      "beat": 9
+    },
+    {
+      "text": "to",
+      "start": 25.67067,
+      "end": 25.76498,
+      "beat": 9
+    },
+    {
+      "text": "fifty",
+      "start": 25.77677,
+      "end": 26.08328,
+      "beat": 9
+    },
+    {
+      "text": "pounds.",
+      "start": 26.09511,
+      "end": 26.60207,
+      "beat": 9
+    },
+    {
+      "text": "The",
+      "start": 26.94395,
+      "end": 27.0972,
+      "beat": 10
+    },
+    {
+      "text": "banker",
+      "start": 27.10899,
+      "end": 27.4155,
+      "beat": 10
+    },
+    {
+      "text": "read",
+      "start": 27.42733,
+      "end": 27.58059,
+      "beat": 10
+    },
+    {
+      "text": "that",
+      "start": 27.59238,
+      "end": 27.72205,
+      "beat": 10
+    },
+    {
+      "text": "again.",
+      "start": 27.73384,
+      "end": 28.12291,
+      "beat": 10
+    },
+    {
+      "text": "A",
+      "start": 28.60483,
+      "end": 28.76988,
+      "beat": 10
+    },
+    {
+      "text": "package.",
+      "start": 28.78167,
+      "end": 29.25326,
+      "beat": 10
+    },
+    {
+      "text": "So",
+      "start": 29.59514,
+      "end": 29.8427,
+      "beat": 11
+    },
+    {
+      "text": "the",
+      "start": 29.85454,
+      "end": 29.93706,
+      "beat": 11
+    },
+    {
+      "text": "supplier",
+      "start": 29.94885,
+      "end": 30.43223,
+      "beat": 11
+    },
+    {
+      "text": "wrapped",
+      "start": 30.44402,
+      "end": 30.71516,
+      "beat": 11
+    },
+    {
+      "text": "each",
+      "start": 30.75053,
+      "end": 30.93915,
+      "beat": 11
+    },
+    {
+      "text": "brick",
+      "start": 30.95094,
+      "end": 31.19851,
+      "beat": 11
+    },
+    {
+      "text": "in",
+      "start": 31.21034,
+      "end": 31.31644,
+      "beat": 11
+    },
+    {
+      "text": "paper,",
+      "start": 31.32822,
+      "end": 31.77624,
+      "beat": 11
+    },
+    {
+      "text": "packed",
+      "start": 31.83519,
+      "end": 32.12991,
+      "beat": 12
+    },
+    {
+      "text": "ten",
+      "start": 32.1417,
+      "end": 32.37747,
+      "beat": 12
+    },
+    {
+      "text": "into",
+      "start": 32.38931,
+      "end": 32.70765,
+      "beat": 12
+    },
+    {
+      "text": "a",
+      "start": 32.71939,
+      "end": 32.76655,
+      "beat": 12
+    },
+    {
+      "text": "wooden",
+      "start": 32.77834,
+      "end": 33.06127,
+      "beat": 12
+    },
+    {
+      "text": "crate,",
+      "start": 33.0731,
+      "end": 33.42681,
+      "beat": 12
+    },
+    {
+      "text": "and",
+      "start": 33.50929,
+      "end": 33.61539,
+      "beat": 12
+    },
+    {
+      "text": "put",
+      "start": 33.62722,
+      "end": 33.81584,
+      "beat": 12
+    },
+    {
+      "text": "it",
+      "start": 33.82763,
+      "end": 33.92194,
+      "beat": 12
+    },
+    {
+      "text": "on",
+      "start": 33.93373,
+      "end": 34.06341,
+      "beat": 12
+    },
+    {
+      "text": "the",
+      "start": 34.07519,
+      "end": 34.14593,
+      "beat": 12
+    },
+    {
+      "text": "scale.",
+      "start": 34.15772,
+      "end": 34.52321,
+      "beat": 12
+    },
+    {
+      "text": "Fifty",
+      "start": 34.86513,
+      "end": 35.24242,
+      "beat": 13
+    },
+    {
+      "text": "pounds.",
+      "start": 35.25416,
+      "end": 35.74934,
+      "beat": 13
+    },
+    {
+      "text": "The",
+      "start": 36.09126,
+      "end": 36.24451,
+      "beat": 13
+    },
+    {
+      "text": "clerk",
+      "start": 36.2563,
+      "end": 36.52744,
+      "beat": 13
+    },
+    {
+      "text": "could",
+      "start": 36.53923,
+      "end": 36.65712,
+      "beat": 13
+    },
+    {
+      "text": "accept",
+      "start": 36.66895,
+      "end": 36.99908,
+      "beat": 13
+    },
+    {
+      "text": "that.",
+      "start": 37.01083,
+      "end": 37.22303,
+      "beat": 13
+    },
+    {
+      "text": "Which",
+      "start": 37.56495,
+      "end": 37.78893,
+      "beat": 14
+    },
+    {
+      "text": "was",
+      "start": 37.80072,
+      "end": 37.9304,
+      "beat": 14
+    },
+    {
+      "text": "fortunate.",
+      "start": 37.94223,
+      "end": 38.37846,
+      "beat": 14
+    },
+    {
+      "text": "Because",
+      "start": 38.85034,
+      "end": 39.16868,
+      "beat": 14
+    },
+    {
+      "text": "here",
+      "start": 39.18042,
+      "end": 39.33368,
+      "beat": 14
+    },
+    {
+      "text": "came",
+      "start": 39.34551,
+      "end": 39.5695,
+      "beat": 14
+    },
+    {
+      "text": "the",
+      "start": 39.58129,
+      "end": 39.6756,
+      "beat": 14
+    },
+    {
+      "text": "other",
+      "start": 39.68739,
+      "end": 39.92316,
+      "beat": 14
+    },
+    {
+      "text": "fourteen",
+      "start": 39.93499,
+      "end": 40.38301,
+      "beat": 14
+    },
+    {
+      "text": "hundred",
+      "start": 40.39476,
+      "end": 40.78383,
+      "beat": 14
+    },
+    {
+      "text": "and",
+      "start": 40.79562,
+      "end": 40.91351,
+      "beat": 14
+    },
+    {
+      "text": "ninety",
+      "start": 40.9253,
+      "end": 41.17287,
+      "beat": 14
+    },
+    {
+      "text": "nine.",
+      "start": 41.1847,
+      "end": 41.50304,
+      "beat": 14
+    },
+    {
+      "text": "Over",
+      "start": 41.84491,
+      "end": 42.15142,
+      "beat": 15
+    },
+    {
+      "text": "thirty",
+      "start": 42.16321,
+      "end": 42.44614,
+      "beat": 15
+    },
+    {
+      "text": "seven",
+      "start": 42.45797,
+      "end": 42.77631,
+      "beat": 15
+    },
+    {
+      "text": "tons",
+      "start": 42.78806,
+      "end": 43.08278,
+      "beat": 15
+    },
+    {
+      "text": "of",
+      "start": 43.09461,
+      "end": 43.16535,
+      "beat": 15
+    },
+    {
+      "text": "mail",
+      "start": 43.17714,
+      "end": 43.48365,
+      "beat": 15
+    },
+    {
+      "text": "started",
+      "start": 43.49544,
+      "end": 43.88451,
+      "beat": 15
+    },
+    {
+      "text": "moving",
+      "start": 43.8963,
+      "end": 44.17923,
+      "beat": 15
+    },
+    {
+      "text": "toward",
+      "start": 44.19102,
+      "end": 44.48574,
+      "beat": 15
+    },
+    {
+      "text": "Vernal.",
+      "start": 44.49757,
+      "end": 44.83949,
+      "beat": 15
+    },
+    {
+      "text": "The",
+      "start": 45.18137,
+      "end": 45.33462,
+      "beat": 16
+    },
+    {
+      "text": "two",
+      "start": 45.34641,
+      "end": 45.52324,
+      "beat": 16
+    },
+    {
+      "text": "postmasters",
+      "start": 45.53503,
+      "end": 46.2424,
+      "beat": 16
+    },
+    {
+      "text": "started",
+      "start": 46.25424,
+      "end": 46.61973,
+      "beat": 16
+    },
+    {
+      "text": "mailing",
+      "start": 46.63148,
+      "end": 46.94982,
+      "beat": 16
+    },
+    {
+      "text": "each",
+      "start": 46.96161,
+      "end": 47.09129,
+      "beat": 16
+    },
+    {
+      "text": "other",
+      "start": 47.10307,
+      "end": 47.30349,
+      "beat": 16
+    },
+    {
+      "text": "complaints.",
+      "start": 47.31527,
+      "end": 47.8576,
+      "beat": 16
+    },
+    {
+      "text": "Washington",
+      "start": 48.19952,
+      "end": 48.77722,
+      "beat": 17
+    },
+    {
+      "text": "finally",
+      "start": 48.78901,
+      "end": 49.20166,
+      "beat": 17
+    },
+    {
+      "text": "told",
+      "start": 49.2134,
+      "end": 49.53174,
+      "beat": 17
+    },
+    {
+      "text": "postmasters",
+      "start": 49.54353,
+      "end": 50.33343,
+      "beat": 17
+    },
+    {
+      "text": "to",
+      "start": 50.34522,
+      "end": 50.45132,
+      "beat": 17
+    },
+    {
+      "text": "flag",
+      "start": 50.46311,
+      "end": 50.85218,
+      "beat": 17
+    },
+    {
+      "text": "shipments",
+      "start": 50.86397,
+      "end": 51.32377,
+      "beat": 17
+    },
+    {
+      "text": "over",
+      "start": 51.35914,
+      "end": 51.54776,
+      "beat": 17
+    },
+    {
+      "text": "two",
+      "start": 51.55955,
+      "end": 51.78354,
+      "beat": 17
+    },
+    {
+      "text": "hundred",
+      "start": 51.79537,
+      "end": 52.16087,
+      "beat": 17
+    },
+    {
+      "text": "pounds",
+      "start": 52.17261,
+      "end": 52.57348,
+      "beat": 17
+    },
+    {
+      "text": "from",
+      "start": 52.58527,
+      "end": 52.72673,
+      "beat": 18
+    },
+    {
+      "text": "the",
+      "start": 52.73852,
+      "end": 52.79746,
+      "beat": 18
+    },
+    {
+      "text": "same",
+      "start": 52.80925,
+      "end": 53.10397,
+      "beat": 18
+    },
+    {
+      "text": "sender",
+      "start": 53.11581,
+      "end": 53.52846,
+      "beat": 18
+    },
+    {
+      "text": "to",
+      "start": 53.5402,
+      "end": 53.66988,
+      "beat": 18
+    },
+    {
+      "text": "the",
+      "start": 53.68171,
+      "end": 53.76423,
+      "beat": 18
+    },
+    {
+      "text": "same",
+      "start": 53.77602,
+      "end": 54.07074,
+      "beat": 18
+    },
+    {
+      "text": "person",
+      "start": 54.08253,
+      "end": 54.54234,
+      "beat": 18
+    },
+    {
+      "text": "in",
+      "start": 54.55413,
+      "end": 54.70738,
+      "beat": 18
+    },
+    {
+      "text": "one",
+      "start": 54.71917,
+      "end": 54.91958,
+      "beat": 18
+    },
+    {
+      "text": "day.",
+      "start": 54.93141,
+      "end": 55.16719,
+      "beat": 18
+    },
+    {
+      "text": "By",
+      "start": 55.65907,
+      "end": 55.85948,
+      "beat": 19
+    },
+    {
+      "text": "then,",
+      "start": 55.87131,
+      "end": 56.0953,
+      "beat": 19
+    },
+    {
+      "text": "the",
+      "start": 56.11887,
+      "end": 56.22497,
+      "beat": 19
+    },
+    {
+      "text": "bank",
+      "start": 56.23676,
+      "end": 56.48433,
+      "beat": 19
+    },
+    {
+      "text": "had",
+      "start": 56.49616,
+      "end": 56.61405,
+      "beat": 19
+    },
+    {
+      "text": "its",
+      "start": 56.62584,
+      "end": 56.74373,
+      "beat": 19
+    },
+    {
+      "text": "bricks.",
+      "start": 56.75551,
+      "end": 57.17995,
+      "beat": 19
+    },
+    {
+      "text": "And",
+      "start": 57.94183,
+      "end": 58.11866,
+      "beat": 20
+    },
+    {
+      "text": "the",
+      "start": 58.1305,
+      "end": 58.20123,
+      "beat": 20
+    },
+    {
+      "text": "post",
+      "start": 58.21302,
+      "end": 58.54315,
+      "beat": 20
+    },
+    {
+      "text": "office",
+      "start": 58.55489,
+      "end": 58.87323,
+      "beat": 20
+    },
+    {
+      "text": "had",
+      "start": 58.88502,
+      "end": 59.05007,
+      "beat": 20
+    },
+    {
+      "text": "made",
+      "start": 59.06186,
+      "end": 59.20332,
+      "beat": 20
+    },
+    {
+      "text": "its",
+      "start": 59.21511,
+      "end": 59.34479,
+      "beat": 20
+    },
+    {
+      "text": "first",
+      "start": 59.35662,
+      "end": 59.65134,
+      "beat": 20
+    },
+    {
+      "text": "deposit.",
+      "start": 59.66313,
+      "end": 60.1583,
+      "beat": 20
+    }
+  ],
+  "voice": "en-US-BrianNeural",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "totalFrames": 1837,
+  "duration": 61.233333333333334,
+  "words": [
+    {
+      "text": "This",
+      "start": 0.05461,
+      "end": 0.2786,
+      "beat": 1
+    },
+    {
+      "text": "man",
+      "start": 0.29039,
+      "end": 0.52617,
+      "beat": 1
+    },
+    {
+      "text": "needed",
+      "start": 0.538,
+      "end": 0.77378,
+      "beat": 1
+    },
+    {
+      "text": "to",
+      "start": 0.78557,
+      "end": 0.87988,
+      "beat": 1
+    },
+    {
+      "text": "build",
+      "start": 0.89166,
+      "end": 1.11565,
+      "beat": 1
+    },
+    {
+      "text": "a",
+      "start": 1.12748,
+      "end": 1.17464,
+      "beat": 1
+    },
+    {
+      "text": "bank.",
+      "start": 1.18643,
+      "end": 1.49294,
+      "beat": 1
+    },
+    {
+      "text": "So",
+      "start": 1.83202,
+      "end": 2.09138,
+      "beat": 1
+    },
+    {
+      "text": "he",
+      "start": 2.10317,
+      "end": 2.20927,
+      "beat": 1
+    },
+    {
+      "text": "bought",
+      "start": 2.2211,
+      "end": 2.4333,
+      "beat": 1
+    },
+    {
+      "text": "stamps.",
+      "start": 2.44508,
+      "end": 2.94026,
+      "beat": 1
+    },
+    {
+      "text": "In",
+      "start": 3.28214,
+      "end": 3.45897,
+      "beat": 2
+    },
+    {
+      "text": "nineteen",
+      "start": 3.4708,
+      "end": 3.83629,
+      "beat": 2
+    },
+    {
+      "text": "sixteen,",
+      "start": 3.84804,
+      "end": 4.43753,
+      "beat": 2
+    },
+    {
+      "text": "Vernal, Utah,",
+      "start": 4.53184,
+      "end": 5.46324,
+      "beat": 2
+    },
+    {
+      "text": "had",
+      "start": 5.5104,
+      "end": 5.65186,
+      "beat": 2
+    },
+    {
+      "text": "a",
+      "start": 5.66365,
+      "end": 5.71081,
+      "beat": 2
+    },
+    {
+      "text": "slight",
+      "start": 5.72259,
+      "end": 6.04093,
+      "beat": 2
+    },
+    {
+      "text": "delivery",
+      "start": 6.05272,
+      "end": 6.41822,
+      "beat": 2
+    },
+    {
+      "text": "problem.",
+      "start": 6.42997,
+      "end": 6.84262,
+      "beat": 2
+    },
+    {
+      "text": "The",
+      "start": 7.1845,
+      "end": 7.34954,
+      "beat": 3
+    },
+    {
+      "text": "railroad",
+      "start": 7.36137,
+      "end": 7.78581,
+      "beat": 3
+    },
+    {
+      "text": "stopped",
+      "start": 7.79756,
+      "end": 8.12769,
+      "beat": 3
+    },
+    {
+      "text": "well",
+      "start": 8.13948,
+      "end": 8.3281,
+      "beat": 3
+    },
+    {
+      "text": "short",
+      "start": 8.33989,
+      "end": 8.59924,
+      "beat": 3
+    },
+    {
+      "text": "of",
+      "start": 8.61107,
+      "end": 8.68181,
+      "beat": 3
+    },
+    {
+      "text": "town.",
+      "start": 8.69359,
+      "end": 9.05909,
+      "beat": 3
+    },
+    {
+      "text": "And",
+      "start": 9.40097,
+      "end": 9.56601,
+      "beat": 4
+    },
+    {
+      "text": "the",
+      "start": 9.5778,
+      "end": 9.66032,
+      "beat": 4
+    },
+    {
+      "text": "banker",
+      "start": 9.67211,
+      "end": 10.03761,
+      "beat": 4
+    },
+    {
+      "text": "wanted",
+      "start": 10.0494,
+      "end": 10.28517,
+      "beat": 4
+    },
+    {
+      "text": "fifteen",
+      "start": 10.29696,
+      "end": 10.7214,
+      "beat": 4
+    },
+    {
+      "text": "thousand",
+      "start": 10.73319,
+      "end": 11.14584,
+      "beat": 4
+    },
+    {
+      "text": "red",
+      "start": 11.15763,
+      "end": 11.38162,
+      "beat": 4
+    },
+    {
+      "text": "bricks",
+      "start": 11.39341,
+      "end": 11.67634,
+      "beat": 4
+    },
+    {
+      "text": "for",
+      "start": 11.68817,
+      "end": 11.79427,
+      "beat": 4
+    },
+    {
+      "text": "the",
+      "start": 11.80606,
+      "end": 11.87679,
+      "beat": 4
+    },
+    {
+      "text": "front",
+      "start": 11.88858,
+      "end": 12.13615,
+      "beat": 4
+    },
+    {
+      "text": "of",
+      "start": 12.14794,
+      "end": 12.19509,
+      "beat": 4
+    },
+    {
+      "text": "his",
+      "start": 12.20692,
+      "end": 12.32481,
+      "beat": 4
+    },
+    {
+      "text": "bank.",
+      "start": 12.3366,
+      "end": 12.63132,
+      "beat": 4
+    },
+    {
+      "text": "Hauling",
+      "start": 12.97324,
+      "end": 13.33873,
+      "beat": 5
+    },
+    {
+      "text": "them",
+      "start": 13.35048,
+      "end": 13.46837,
+      "beat": 5
+    },
+    {
+      "text": "by",
+      "start": 13.4802,
+      "end": 13.59809,
+      "beat": 5
+    },
+    {
+      "text": "wagon",
+      "start": 13.60988,
+      "end": 14.04611,
+      "beat": 5
+    },
+    {
+      "text": "would",
+      "start": 14.0579,
+      "end": 14.17579,
+      "beat": 5
+    },
+    {
+      "text": "cost",
+      "start": 14.18757,
+      "end": 14.50591,
+      "beat": 5
+    },
+    {
+      "text": "four",
+      "start": 14.51766,
+      "end": 14.76523,
+      "beat": 5
+    },
+    {
+      "text": "times",
+      "start": 14.77706,
+      "end": 15.0954,
+      "beat": 5
+    },
+    {
+      "text": "what",
+      "start": 15.10715,
+      "end": 15.22503,
+      "beat": 5
+    },
+    {
+      "text": "the",
+      "start": 15.23682,
+      "end": 15.30756,
+      "beat": 5
+    },
+    {
+      "text": "bricks",
+      "start": 15.31939,
+      "end": 15.54337,
+      "beat": 5
+    },
+    {
+      "text": "cost.",
+      "start": 15.55516,
+      "end": 15.9796,
+      "beat": 5
+    },
+    {
+      "text": "Then",
+      "start": 16.32148,
+      "end": 16.55726,
+      "beat": 6
+    },
+    {
+      "text": "he",
+      "start": 16.56909,
+      "end": 16.72234,
+      "beat": 6
+    },
+    {
+      "text": "remembered",
+      "start": 16.73413,
+      "end": 17.135,
+      "beat": 6
+    },
+    {
+      "text": "who",
+      "start": 17.14674,
+      "end": 17.31179,
+      "beat": 6
+    },
+    {
+      "text": "already",
+      "start": 17.32362,
+      "end": 17.71269,
+      "beat": 6
+    },
+    {
+      "text": "made",
+      "start": 17.72444,
+      "end": 17.91306,
+      "beat": 6
+    },
+    {
+      "text": "the",
+      "start": 17.92489,
+      "end": 17.99562,
+      "beat": 6
+    },
+    {
+      "text": "trip.",
+      "start": 18.00741,
+      "end": 18.31392,
+      "beat": 6
+    },
+    {
+      "text": "The",
+      "start": 18.65584,
+      "end": 18.79731,
+      "beat": 7
+    },
+    {
+      "text": "United",
+      "start": 18.8091,
+      "end": 19.18638,
+      "beat": 7
+    },
+    {
+      "text": "States",
+      "start": 19.19817,
+      "end": 19.5283,
+      "beat": 7
+    },
+    {
+      "text": "Post",
+      "start": 19.54005,
+      "end": 19.85839,
+      "beat": 7
+    },
+    {
+      "text": "Office.",
+      "start": 19.87018,
+      "end": 20.32998,
+      "beat": 7
+    },
+    {
+      "text": "And",
+      "start": 20.67186,
+      "end": 20.87227,
+      "beat": 7
+    },
+    {
+      "text": "postage",
+      "start": 20.88406,
+      "end": 21.29671,
+      "beat": 7
+    },
+    {
+      "text": "was",
+      "start": 21.3085,
+      "end": 21.43818,
+      "beat": 7
+    },
+    {
+      "text": "cheap.",
+      "start": 21.44997,
+      "end": 21.7801,
+      "beat": 7
+    },
+    {
+      "text": "There",
+      "start": 22.12197,
+      "end": 22.29881,
+      "beat": 8
+    },
+    {
+      "text": "was",
+      "start": 22.31064,
+      "end": 22.42852,
+      "beat": 8
+    },
+    {
+      "text": "just",
+      "start": 22.44031,
+      "end": 22.62893,
+      "beat": 8
+    },
+    {
+      "text": "one",
+      "start": 22.64072,
+      "end": 22.86471,
+      "beat": 8
+    },
+    {
+      "text": "tiny",
+      "start": 22.87654,
+      "end": 23.21846,
+      "beat": 8
+    },
+    {
+      "text": "detail",
+      "start": 23.23021,
+      "end": 23.71359,
+      "beat": 8
+    },
+    {
+      "text": "in",
+      "start": 23.72538,
+      "end": 23.83148,
+      "beat": 8
+    },
+    {
+      "text": "the",
+      "start": 23.84327,
+      "end": 23.914,
+      "beat": 8
+    },
+    {
+      "text": "rules.",
+      "start": 23.92579,
+      "end": 24.36202,
+      "beat": 8
+    },
+    {
+      "text": "A",
+      "start": 24.70394,
+      "end": 24.85719,
+      "beat": 9
+    },
+    {
+      "text": "package",
+      "start": 24.86898,
+      "end": 25.23448,
+      "beat": 9
+    },
+    {
+      "text": "could",
+      "start": 25.24623,
+      "end": 25.38769,
+      "beat": 9
+    },
+    {
+      "text": "weigh",
+      "start": 25.39952,
+      "end": 25.54099,
+      "beat": 9
+    },
+    {
+      "text": "up",
+      "start": 25.55278,
+      "end": 25.65888,
+      "beat": 9
+    },
+    {
+      "text": "to",
+      "start": 25.67067,
+      "end": 25.76498,
+      "beat": 9
+    },
+    {
+      "text": "fifty",
+      "start": 25.77677,
+      "end": 26.08328,
+      "beat": 9
+    },
+    {
+      "text": "pounds.",
+      "start": 26.09511,
+      "end": 26.60207,
+      "beat": 9
+    },
+    {
+      "text": "The",
+      "start": 26.94395,
+      "end": 27.0972,
+      "beat": 10
+    },
+    {
+      "text": "banker",
+      "start": 27.10899,
+      "end": 27.4155,
+      "beat": 10
+    },
+    {
+      "text": "read",
+      "start": 27.42733,
+      "end": 27.58059,
+      "beat": 10
+    },
+    {
+      "text": "that",
+      "start": 27.59238,
+      "end": 27.72205,
+      "beat": 10
+    },
+    {
+      "text": "again.",
+      "start": 27.73384,
+      "end": 28.12291,
+      "beat": 10
+    },
+    {
+      "text": "A",
+      "start": 28.60483,
+      "end": 28.76988,
+      "beat": 10
+    },
+    {
+      "text": "package.",
+      "start": 28.78167,
+      "end": 29.25326,
+      "beat": 10
+    },
+    {
+      "text": "So",
+      "start": 29.59514,
+      "end": 29.8427,
+      "beat": 11
+    },
+    {
+      "text": "the",
+      "start": 29.85454,
+      "end": 29.93706,
+      "beat": 11
+    },
+    {
+      "text": "supplier",
+      "start": 29.94885,
+      "end": 30.43223,
+      "beat": 11
+    },
+    {
+      "text": "wrapped",
+      "start": 30.44402,
+      "end": 30.71516,
+      "beat": 11
+    },
+    {
+      "text": "each",
+      "start": 30.75053,
+      "end": 30.93915,
+      "beat": 11
+    },
+    {
+      "text": "brick",
+      "start": 30.95094,
+      "end": 31.19851,
+      "beat": 11
+    },
+    {
+      "text": "in",
+      "start": 31.21034,
+      "end": 31.31644,
+      "beat": 11
+    },
+    {
+      "text": "paper,",
+      "start": 31.32822,
+      "end": 31.77624,
+      "beat": 11
+    },
+    {
+      "text": "packed",
+      "start": 31.83519,
+      "end": 32.12991,
+      "beat": 12
+    },
+    {
+      "text": "ten",
+      "start": 32.1417,
+      "end": 32.37747,
+      "beat": 12
+    },
+    {
+      "text": "into",
+      "start": 32.38931,
+      "end": 32.70765,
+      "beat": 12
+    },
+    {
+      "text": "a",
+      "start": 32.71939,
+      "end": 32.76655,
+      "beat": 12
+    },
+    {
+      "text": "wooden",
+      "start": 32.77834,
+      "end": 33.06127,
+      "beat": 12
+    },
+    {
+      "text": "crate,",
+      "start": 33.0731,
+      "end": 33.42681,
+      "beat": 12
+    },
+    {
+      "text": "and",
+      "start": 33.50929,
+      "end": 33.61539,
+      "beat": 12
+    },
+    {
+      "text": "put",
+      "start": 33.62722,
+      "end": 33.81584,
+      "beat": 12
+    },
+    {
+      "text": "it",
+      "start": 33.82763,
+      "end": 33.92194,
+      "beat": 12
+    },
+    {
+      "text": "on",
+      "start": 33.93373,
+      "end": 34.06341,
+      "beat": 12
+    },
+    {
+      "text": "the",
+      "start": 34.07519,
+      "end": 34.14593,
+      "beat": 12
+    },
+    {
+      "text": "scale.",
+      "start": 34.15772,
+      "end": 34.52321,
+      "beat": 12
+    },
+    {
+      "text": "Fifty",
+      "start": 34.86513,
+      "end": 35.24242,
+      "beat": 13
+    },
+    {
+      "text": "pounds.",
+      "start": 35.25416,
+      "end": 35.74934,
+      "beat": 13
+    },
+    {
+      "text": "The",
+      "start": 36.09126,
+      "end": 36.24451,
+      "beat": 13
+    },
+    {
+      "text": "clerk",
+      "start": 36.2563,
+      "end": 36.52744,
+      "beat": 13
+    },
+    {
+      "text": "could",
+      "start": 36.53923,
+      "end": 36.65712,
+      "beat": 13
+    },
+    {
+      "text": "accept",
+      "start": 36.66895,
+      "end": 36.99908,
+      "beat": 13
+    },
+    {
+      "text": "that.",
+      "start": 37.01083,
+      "end": 37.22303,
+      "beat": 13
+    },
+    {
+      "text": "Which",
+      "start": 37.56495,
+      "end": 37.78893,
+      "beat": 14
+    },
+    {
+      "text": "was",
+      "start": 37.80072,
+      "end": 37.9304,
+      "beat": 14
+    },
+    {
+      "text": "fortunate.",
+      "start": 37.94223,
+      "end": 38.37846,
+      "beat": 14
+    },
+    {
+      "text": "Because",
+      "start": 38.85034,
+      "end": 39.16868,
+      "beat": 14
+    },
+    {
+      "text": "here",
+      "start": 39.18042,
+      "end": 39.33368,
+      "beat": 14
+    },
+    {
+      "text": "came",
+      "start": 39.34551,
+      "end": 39.5695,
+      "beat": 14
+    },
+    {
+      "text": "the",
+      "start": 39.58129,
+      "end": 39.6756,
+      "beat": 14
+    },
+    {
+      "text": "other",
+      "start": 39.68739,
+      "end": 39.92316,
+      "beat": 14
+    },
+    {
+      "text": "fourteen",
+      "start": 39.93499,
+      "end": 40.38301,
+      "beat": 14
+    },
+    {
+      "text": "hundred",
+      "start": 40.39476,
+      "end": 40.78383,
+      "beat": 14
+    },
+    {
+      "text": "and",
+      "start": 40.79562,
+      "end": 40.91351,
+      "beat": 14
+    },
+    {
+      "text": "ninety",
+      "start": 40.9253,
+      "end": 41.17287,
+      "beat": 14
+    },
+    {
+      "text": "nine.",
+      "start": 41.1847,
+      "end": 41.50304,
+      "beat": 14
+    },
+    {
+      "text": "Over",
+      "start": 41.84491,
+      "end": 42.15142,
+      "beat": 15
+    },
+    {
+      "text": "thirty",
+      "start": 42.16321,
+      "end": 42.44614,
+      "beat": 15
+    },
+    {
+      "text": "seven",
+      "start": 42.45797,
+      "end": 42.77631,
+      "beat": 15
+    },
+    {
+      "text": "tons",
+      "start": 42.78806,
+      "end": 43.08278,
+      "beat": 15
+    },
+    {
+      "text": "of",
+      "start": 43.09461,
+      "end": 43.16535,
+      "beat": 15
+    },
+    {
+      "text": "mail",
+      "start": 43.17714,
+      "end": 43.48365,
+      "beat": 15
+    },
+    {
+      "text": "started",
+      "start": 43.49544,
+      "end": 43.88451,
+      "beat": 15
+    },
+    {
+      "text": "moving",
+      "start": 43.8963,
+      "end": 44.17923,
+      "beat": 15
+    },
+    {
+      "text": "toward",
+      "start": 44.19102,
+      "end": 44.48574,
+      "beat": 15
+    },
+    {
+      "text": "Vernal.",
+      "start": 44.49757,
+      "end": 44.83949,
+      "beat": 15
+    },
+    {
+      "text": "The",
+      "start": 45.18137,
+      "end": 45.33462,
+      "beat": 16
+    },
+    {
+      "text": "two",
+      "start": 45.34641,
+      "end": 45.52324,
+      "beat": 16
+    },
+    {
+      "text": "postmasters",
+      "start": 45.53503,
+      "end": 46.2424,
+      "beat": 16
+    },
+    {
+      "text": "started",
+      "start": 46.25424,
+      "end": 46.61973,
+      "beat": 16
+    },
+    {
+      "text": "mailing",
+      "start": 46.63148,
+      "end": 46.94982,
+      "beat": 16
+    },
+    {
+      "text": "each",
+      "start": 46.96161,
+      "end": 47.09129,
+      "beat": 16
+    },
+    {
+      "text": "other",
+      "start": 47.10307,
+      "end": 47.30349,
+      "beat": 16
+    },
+    {
+      "text": "complaints.",
+      "start": 47.31527,
+      "end": 47.8576,
+      "beat": 16
+    },
+    {
+      "text": "Washington",
+      "start": 48.19952,
+      "end": 48.77722,
+      "beat": 17
+    },
+    {
+      "text": "finally",
+      "start": 48.78901,
+      "end": 49.20166,
+      "beat": 17
+    },
+    {
+      "text": "told",
+      "start": 49.2134,
+      "end": 49.53174,
+      "beat": 17
+    },
+    {
+      "text": "postmasters",
+      "start": 49.54353,
+      "end": 50.33343,
+      "beat": 17
+    },
+    {
+      "text": "to",
+      "start": 50.34522,
+      "end": 50.45132,
+      "beat": 17
+    },
+    {
+      "text": "flag",
+      "start": 50.46311,
+      "end": 50.85218,
+      "beat": 17
+    },
+    {
+      "text": "shipments",
+      "start": 50.86397,
+      "end": 51.32377,
+      "beat": 17
+    },
+    {
+      "text": "over",
+      "start": 51.35914,
+      "end": 51.54776,
+      "beat": 17
+    },
+    {
+      "text": "two",
+      "start": 51.55955,
+      "end": 51.78354,
+      "beat": 17
+    },
+    {
+      "text": "hundred",
+      "start": 51.79537,
+      "end": 52.16087,
+      "beat": 17
+    },
+    {
+      "text": "pounds",
+      "start": 52.17261,
+      "end": 52.57348,
+      "beat": 17
+    },
+    {
+      "text": "from",
+      "start": 52.58527,
+      "end": 52.72673,
+      "beat": 18
+    },
+    {
+      "text": "the",
+      "start": 52.73852,
+      "end": 52.79746,
+      "beat": 18
+    },
+    {
+      "text": "same",
+      "start": 52.80925,
+      "end": 53.10397,
+      "beat": 18
+    },
+    {
+      "text": "sender",
+      "start": 53.11581,
+      "end": 53.52846,
+      "beat": 18
+    },
+    {
+      "text": "to",
+      "start": 53.5402,
+      "end": 53.66988,
+      "beat": 18
+    },
+    {
+      "text": "the",
+      "start": 53.68171,
+      "end": 53.76423,
+      "beat": 18
+    },
+    {
+      "text": "same",
+      "start": 53.77602,
+      "end": 54.07074,
+      "beat": 18
+    },
+    {
+      "text": "person",
+      "start": 54.08253,
+      "end": 54.54234,
+      "beat": 18
+    },
+    {
+      "text": "in",
+      "start": 54.55413,
+      "end": 54.70738,
+      "beat": 18
+    },
+    {
+      "text": "one",
+      "start": 54.71917,
+      "end": 54.91958,
+      "beat": 18
+    },
+    {
+      "text": "day.",
+      "start": 54.93141,
+      "end": 55.16719,
+      "beat": 18
+    },
+    {
+      "text": "By",
+      "start": 55.65907,
+      "end": 55.85948,
+      "beat": 19
+    },
+    {
+      "text": "then,",
+      "start": 55.87131,
+      "end": 56.0953,
+      "beat": 19
+    },
+    {
+      "text": "the",
+      "start": 56.11887,
+      "end": 56.22497,
+      "beat": 19
+    },
+    {
+      "text": "bank",
+      "start": 56.23676,
+      "end": 56.48433,
+      "beat": 19
+    },
+    {
+      "text": "had",
+      "start": 56.49616,
+      "end": 56.61405,
+      "beat": 19
+    },
+    {
+      "text": "its",
+      "start": 56.62584,
+      "end": 56.74373,
+      "beat": 19
+    },
+    {
+      "text": "bricks.",
+      "start": 56.75551,
+      "end": 57.17995,
+      "beat": 19
+    },
+    {
+      "text": "And",
+      "start": 57.94183,
+      "end": 58.11866,
+      "beat": 20
+    },
+    {
+      "text": "the",
+      "start": 58.1305,
+      "end": 58.20123,
+      "beat": 20
+    },
+    {
+      "text": "post",
+      "start": 58.21302,
+      "end": 58.54315,
+      "beat": 20
+    },
+    {
+      "text": "office",
+      "start": 58.55489,
+      "end": 58.87323,
+      "beat": 20
+    },
+    {
+      "text": "had",
+      "start": 58.88502,
+      "end": 59.05007,
+      "beat": 20
+    },
+    {
+      "text": "made",
+      "start": 59.06186,
+      "end": 59.20332,
+      "beat": 20
+    },
+    {
+      "text": "its",
+      "start": 59.21511,
+      "end": 59.34479,
+      "beat": 20
+    },
+    {
+      "text": "first",
+      "start": 59.35662,
+      "end": 59.65134,
+      "beat": 20
+    },
+    {
+      "text": "deposit.",
+      "start": 59.66313,
+      "end": 60.1583,
+      "beat": 20
+    }
+  ],
+  "beats": [
+    {
+      "id": 1,
+      "text": "This man needed to build a bank. So he bought stamps.",
+      "direction": "Gold waistcoat and bowler, brick in both hands above the counter. Push toward the postage on its face.",
+      "start": 0,
+      "first": 0,
+      "last": 10,
+      "end": 3.2666666666666666
+    },
+    {
+      "id": 2,
+      "text": "In nineteen sixteen, Vernal, Utah, had a slight delivery problem.",
+      "direction": "Crane down from desert mesas to a lone blue uniform at a timber post office.",
+      "start": 3.2666666666666666,
+      "first": 11,
+      "last": 19,
+      "end": 7.2
+    },
+    {
+      "id": 3,
+      "text": "The railroad stopped well short of town.",
+      "direction": "Track a steam engine to the end of a miniature track. The postman looks down the empty road.",
+      "start": 7.2,
+      "first": 20,
+      "last": 26,
+      "end": 9.4
+    },
+    {
+      "id": 4,
+      "text": "And the banker wanted fifteen thousand red bricks for the front of his bank.",
+      "direction": "Dolly out from one red brick to a yard full of them. Banker beams.",
+      "start": 9.4,
+      "first": 27,
+      "last": 40,
+      "end": 12.966666666666667
+    },
+    {
+      "id": 5,
+      "text": "Hauling them by wagon would cost four times what the bricks cost.",
+      "direction": "Dutch push on a freight quote. The banker recoils as coins stack up.",
+      "start": 12.966666666666667,
+      "first": 41,
+      "last": 52,
+      "end": 16.333333333333332
+    },
+    {
+      "id": 6,
+      "text": "Then he remembered who already made the trip.",
+      "direction": "Rack from a bobbing envelope to the postman waving in the street.",
+      "start": 16.333333333333332,
+      "first": 53,
+      "last": 60,
+      "end": 18.666666666666668
+    },
+    {
+      "id": 7,
+      "text": "The United States Post Office. And postage was cheap.",
+      "direction": "Slide past sorting slots to the clerk at the brass grille. He smiles.",
+      "start": 18.666666666666668,
+      "first": 61,
+      "last": 69,
+      "end": 22.133333333333333
+    },
+    {
+      "id": 8,
+      "text": "There was just one tiny detail in the rules.",
+      "direction": "Push into the banker's narrowed eyes as he lifts a rule card.",
+      "start": 22.133333333333333,
+      "first": 70,
+      "last": 78,
+      "end": 24.7
+    },
+    {
+      "id": 9,
+      "text": "A package could weigh up to fifty pounds.",
+      "direction": "Macro dolly toward a round postal scale. The clerk points to the limit.",
+      "start": 24.7,
+      "first": 79,
+      "last": 86,
+      "end": 26.933333333333334
+    },
+    {
+      "id": 10,
+      "text": "The banker read that again. A package.",
+      "direction": "Whip into the rule card. One gloved finger singles out the word package.",
+      "start": 26.933333333333334,
+      "first": 87,
+      "last": 93,
+      "end": 29.6
+    },
+    {
+      "id": 11,
+      "text": "So the supplier wrapped each brick in paper,",
+      "direction": "Orbit the packing bench. A brick turns in paper under the banker's watch.",
+      "start": 29.6,
+      "first": 94,
+      "last": 101,
+      "end": 31.833333333333332
+    },
+    {
+      "id": 12,
+      "text": "packed ten into a wooden crate, and put it on the scale.",
+      "direction": "Crane over the open crate as two rows of parcels drop home.",
+      "start": 31.833333333333332,
+      "first": 102,
+      "last": 113,
+      "end": 34.86666666666667
+    },
+    {
+      "id": 13,
+      "text": "Fifty pounds. The clerk could accept that.",
+      "direction": "The scale needle swings up and settles. The clerk gives a satisfied nod.",
+      "start": 34.86666666666667,
+      "first": 114,
+      "last": 120,
+      "end": 37.56666666666667
+    },
+    {
+      "id": 14,
+      "text": "Which was fortunate. Because here came the other fourteen hundred and ninety nine.",
+      "direction": "Pull back from one crate through a canyon of boxes. The clerk's eyes pop.",
+      "start": 37.56666666666667,
+      "first": 121,
+      "last": 133,
+      "end": 41.833333333333336
+    },
+    {
+      "id": 15,
+      "text": "Over thirty seven tons of mail started moving toward Vernal.",
+      "direction": "Track alongside a laden mail wagon. The postman braces against the load.",
+      "start": 41.833333333333336,
+      "first": 134,
+      "last": 143,
+      "end": 45.166666666666664
+    },
+    {
+      "id": 16,
+      "text": "The two postmasters started mailing each other complaints.",
+      "direction": "Two letters cross over a mountain pass. The exhausted postman ducks.",
+      "start": 45.166666666666664,
+      "first": 144,
+      "last": 151,
+      "end": 48.2
+    },
+    {
+      "id": 17,
+      "text": "Washington finally told postmasters to flag shipments over two hundred pounds",
+      "direction": "Tilt up a postal bulletin as the clerk lifts a caution flag.",
+      "start": 48.2,
+      "first": 152,
+      "last": 162,
+      "end": 52.6
+    },
+    {
+      "id": 18,
+      "text": "from the same sender to the same person in one day.",
+      "direction": "Move across the matching labels and a day calendar. Clerk counts boxes.",
+      "start": 52.6,
+      "first": 163,
+      "last": 173,
+      "end": 55.666666666666664
+    },
+    {
+      "id": 19,
+      "text": "By then, the bank had its bricks.",
+      "direction": "The banker watches the courses rise. Crane back from the last brick to the bank's front.",
+      "start": 55.666666666666664,
+      "first": 174,
+      "last": 180,
+      "end": 57.93333333333333
+    },
+    {
+      "id": 20,
+      "text": "And the post office had made its first deposit.",
+      "direction": "The postman slams a rubber stamp. Hold the giant red delivery mark across the bank.",
+      "start": 57.93333333333333,
+      "first": 181,
+      "last": 189,
+      "end": 61.233333333333334
+    }
+  ],
+  "slam": 60.043130000000005,
+  "alignment": {
+    "slope": 0.9997613877336093,
+    "offset": 0.1286383579476831,
+    "trim": 0.174,
+    "pauses": [
+      [
+        92,
+        0.14
+      ],
+      [
+        124,
+        0.13
+      ],
+      [
+        174,
+        0.15
+      ],
+      [
+        181,
+        0.42
+      ]
+    ]
+  }
+}

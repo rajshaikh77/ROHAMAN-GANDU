@@ -1,0 +1,6 @@
+{
+  "fixture":true, "duration":5.4,
+  "words":[{"text":"Drop","start":0.1,"end":0.54},{"text":"Bounce","start":0.8,"end":1.28},{"text":"Again","start":1.64,"end":2.1},{"text":"Watch","start":2.45,"end":2.91},{"text":"closely","start":3.1,"end":3.68},{"text":"Caught","start":4.25,"end":4.86}],
+  "beats":[0,{"word":3}],
+  "events":{"hit":{"word":1},"second":{"word":2},"catch":{"word":5}}
+}

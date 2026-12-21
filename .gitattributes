@@ -1,0 +1,2 @@
+mailed-bank-flow/output/The_Mailed_Bank_Flow.mp4 filter=lfs diff=lfs merge=lfs -text
+mailed-bank-3d/output/The_Man_Who_Mailed_an_Entire_Bank.mp4 filter=lfs diff=lfs merge=lfs -text

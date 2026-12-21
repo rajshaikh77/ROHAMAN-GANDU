@@ -1,0 +1,37 @@
+[
+  {
+    "text": "three",
+    "start": 0.1,
+    "end": 0.382625
+  },
+  {
+    "text": "tons",
+    "start": 0.393458,
+    "end": 0.643458
+  },
+  {
+    "text": "of",
+    "start": 0.654333,
+    "end": 0.730416
+  },
+  {
+    "text": "solid",
+    "start": 0.741291,
+    "end": 1.099999
+  },
+  {
+    "text": "bronze",
+    "start": 1.110875,
+    "end": 1.3935
+  },
+  {
+    "text": "groaned",
+    "start": 1.404333,
+    "end": 1.795624
+  },
+  {
+    "text": "open",
+    "start": 1.806541,
+    "end": 2.110874
+  }
+]
